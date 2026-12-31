@@ -62,7 +62,7 @@
     "viewport_width": 1024,
     "viewport_height": 768,
     "locale": "en-US",
-    "user_agent_suffix": "ServiceNowDocsLinkCheck/1.0 (+https://github.com/YOUR_USER/YOUR_REPO)",
+    "user_agent_suffix": "ServiceNowDocsLinkCheck/1.0 (+https://github.com/ByThePowerOfCode/NowSupportLinkHealth)",
     "block_resource_types": ["image", "media", "font"]
   },
 
