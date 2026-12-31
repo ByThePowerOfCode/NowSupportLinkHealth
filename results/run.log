@@ -43,3 +43,5 @@
 2026-12-31T22:47:10Z INFO    verify: [5/5] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=13fd98de1bfd6510a4de35df034bcbce (1768 ms) [Login-wall text visible]
 2026-12-31T22:47:10Z INFO    verify: Status counts so far: {'Accessible': 0, 'Inaccessible': 5, 'Not found': 0, 'Error': 0, 'Redirect': 0}
 2026-12-31T22:47:10Z INFO    verify: All 5 unique URLs have a recorded status.
+2026-12-31T22:47:21Z INFO    build: Wrote results/latest.json: 5 unique links, 8 occurrences, counts {'Accessible': 0, 'Inaccessible': 5, 'Not found': 0, 'Error': 0, 'Redirect': 0}
+2026-12-31T22:47:21Z WARNING build: Limited run (--limit 5): history and last_scanned_sha.txt were not updated.
