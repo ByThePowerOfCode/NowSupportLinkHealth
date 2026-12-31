@@ -1,0 +1,6 @@
+work/
+results/probe/
+__pycache__/
+*.pyc
+.venv/
+_site/
