@@ -31,6 +31,12 @@ log = logging.getLogger("extract")
 MD_LINK_PREFIX = re.compile(r"\[((?:[^\[\]\n]|\[[^\[\]\n]*\])*)\]\(\s*<?\s*$")
 BINARY_SNIFF_BYTES = 8192
 
+# Markdown backslash escapes: \_  \*  \(  \)  \[  \]  etc.
+MD_ESCAPE_RE = re.compile(r"\\([\\`*_{}\[\]()#+\-.!|~<>&])")
+
+def unescape_markdown(url: str) -> str:
+    """Turn Markdown-escaped characters back into literals, e.g. kb\\_article\\_view -> kb_article_view."""
+    return MD_ESCAPE_RE.sub(r"\1", url)
 
 def github_api(path: str) -> dict[str, Any]:
     url = f"https://api.github.com/{path.lstrip('/')}"
