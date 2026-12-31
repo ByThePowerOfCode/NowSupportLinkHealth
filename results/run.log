@@ -18,3 +18,14 @@
 2026-12-31T20:50:40Z INFO    verify: All 10 unique URLs have a recorded status.
 2026-12-31T20:50:53Z INFO    build: Wrote results/latest.json: 10 unique links, 51 occurrences, counts {'Accessible': 1, 'Inaccessible': 8, 'Not found': 0, 'Error': 1, 'Redirect': 0}
 2026-12-31T20:50:53Z WARNING build: Limited run (--limit 10): history and last_scanned_sha.txt were not updated.
+2026-12-31T21:02:23Z INFO    verify: Test run: limited to the first 2 unique URLs
+2026-12-31T21:02:23Z INFO    verify: Not resuming: discarding existing checkpoint /home/runner/work/NowSupportLinkHealth/NowSupportLinkHealth/results/partial/cdde164fcb10e84de911fd1c1d9d598efd6a30f3.jsonl
+2026-12-31T21:02:23Z INFO    verify: Commit cdde164fcb10: 2 unique URLs in scope, 0 already recorded, 2 to check
+2026-12-31T21:02:23Z WARNING verify: selectors.article_body_verified is false: confirm the article body selector against a known public article before trusting Accessible/Inaccessible counts.
+2026-12-31T21:02:23Z INFO    verify: User agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36 ServiceNowDocsLinkCheck/1.0 (+https://github.com/ByThePowerOfCode/NowSupportLinkHealth)
+2026-12-31T21:02:28Z INFO    verify: [1/2] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=0a303c69474bc710d1a5ab29736d4361 (1691 ms) [Login-wall text visible]
+2026-12-31T21:03:10Z WARNING verify: Attempt 1/3 failed for https://support.servicenow.com/kb?id=kb%5C_article%5C_view (No article body, login wall, or not-found message within 45s); retrying in 7s
+2026-12-31T21:04:05Z WARNING verify: Attempt 2/3 failed for https://support.servicenow.com/kb?id=kb%5C_article%5C_view (No article body, login wall, or not-found message within 45s); retrying in 14s
+2026-12-31T21:05:05Z INFO    verify: [2/2] Error        https://support.servicenow.com/kb?id=kb%5C_article%5C_view (45001 ms) [No article body, login wall, or not-found message within 45s]
+2026-12-31T21:05:05Z INFO    verify: Status counts so far: {'Accessible': 0, 'Inaccessible': 1, 'Not found': 0, 'Error': 1, 'Redirect': 0}
+2026-12-31T21:05:05Z INFO    verify: All 2 unique URLs have a recorded status.
