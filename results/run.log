@@ -16,3 +16,5 @@
 2026-12-31T20:50:40Z INFO    verify: [10/10] Error        https://support.servicenow.com/kb?id=kb%5C_article%5C_view (45003 ms) [No article body, login wall, or not-found message within 45s]
 2026-12-31T20:50:40Z INFO    verify: Status counts so far: {'Accessible': 1, 'Inaccessible': 8, 'Not found': 0, 'Error': 1, 'Redirect': 0}
 2026-12-31T20:50:40Z INFO    verify: All 10 unique URLs have a recorded status.
+2026-12-31T20:50:53Z INFO    build: Wrote results/latest.json: 10 unique links, 51 occurrences, counts {'Accessible': 1, 'Inaccessible': 8, 'Not found': 0, 'Error': 1, 'Redirect': 0}
+2026-12-31T20:50:53Z WARNING build: Limited run (--limit 10): history and last_scanned_sha.txt were not updated.
