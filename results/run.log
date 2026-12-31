@@ -1,0 +1,18 @@
+2026-12-31T20:48:01Z INFO    verify: Test run: limited to the first 10 unique URLs
+2026-12-31T20:48:01Z INFO    verify: Commit cdde164fcb10: 10 unique URLs in scope, 0 already recorded, 10 to check
+2026-12-31T20:48:01Z WARNING verify: selectors.article_body_verified is false: confirm the article body selector against a known public article before trusting Accessible/Inaccessible counts.
+2026-12-31T20:48:01Z INFO    verify: User agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36 ServiceNowDocsLinkCheck/1.0 (+https://github.com/ByThePowerOfCode/NowSupportLinkHealth)
+2026-12-31T20:48:05Z INFO    verify: [1/10] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=0a303c69474bc710d1a5ab29736d4361 (2053 ms) [Login-wall text visible]
+2026-12-31T20:48:06Z INFO    verify: [2/10] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=0d2295ee4721e2102c31b98a436d43ec (1996 ms) [Login-wall text visible]
+2026-12-31T20:48:08Z INFO    verify: [3/10] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=0e382d13477966102c31b98a436d43fa (1724 ms) [Login-wall text visible]
+2026-12-31T20:48:09Z INFO    verify: [4/10] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=124d33e697d4db980ed83bbe2153af66 (1706 ms) [Login-wall text visible]
+2026-12-31T20:48:13Z INFO    verify: [5/10] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=13fd98de1bfd6510a4de35df034bcbce (1727 ms) [Login-wall text visible]
+2026-12-31T20:48:15Z INFO    verify: [6/10] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=1bf707c5938fe550d9743f986cba10b9 (4633 ms)
+2026-12-31T20:48:17Z INFO    verify: [7/10] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=1df9d8bc93a82ad07c79b36d6cba1058 (1480 ms) [Login-wall text visible]
+2026-12-31T20:48:19Z INFO    verify: [8/10] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=1f87321d93507290d9743f986cba10c1 (1384 ms) [Login-wall text visible]
+2026-12-31T20:48:22Z INFO    verify: [9/10] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=269e049147e5aa503b05ff48436d433c (1436 ms) [Login-wall text visible]
+2026-12-31T20:48:49Z WARNING verify: Attempt 1/3 failed for https://support.servicenow.com/kb?id=kb%5C_article%5C_view (No article body, login wall, or not-found message within 45s); retrying in 7s
+2026-12-31T20:49:42Z WARNING verify: Attempt 2/3 failed for https://support.servicenow.com/kb?id=kb%5C_article%5C_view (No article body, login wall, or not-found message within 45s); retrying in 11s
+2026-12-31T20:50:40Z INFO    verify: [10/10] Error        https://support.servicenow.com/kb?id=kb%5C_article%5C_view (45003 ms) [No article body, login wall, or not-found message within 45s]
+2026-12-31T20:50:40Z INFO    verify: Status counts so far: {'Accessible': 1, 'Inaccessible': 8, 'Not found': 0, 'Error': 1, 'Redirect': 0}
+2026-12-31T20:50:40Z INFO    verify: All 10 unique URLs have a recorded status.
