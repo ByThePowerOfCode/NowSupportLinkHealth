@@ -45,3 +45,60 @@
 2026-12-31T22:47:10Z INFO    verify: All 5 unique URLs have a recorded status.
 2026-12-31T22:47:21Z INFO    build: Wrote results/latest.json: 5 unique links, 8 occurrences, counts {'Accessible': 0, 'Inaccessible': 5, 'Not found': 0, 'Error': 0, 'Redirect': 0}
 2026-12-31T22:47:21Z WARNING build: Limited run (--limit 5): history and last_scanned_sha.txt were not updated.
+2026-12-31T22:53:35Z INFO    verify: Test run: limited to the first 50 unique URLs
+2026-12-31T22:53:35Z INFO    verify: Not resuming: discarding existing checkpoint /home/runner/work/NowSupportLinkHealth/NowSupportLinkHealth/results/partial/cdde164fcb10e84de911fd1c1d9d598efd6a30f3.jsonl
+2026-12-31T22:53:35Z INFO    verify: Commit cdde164fcb10: 50 unique URLs in scope, 0 already recorded, 50 to check
+2026-12-31T22:53:35Z WARNING verify: selectors.article_body_verified is false: confirm the article body selector against a known public article before trusting Accessible/Inaccessible counts.
+2026-12-31T22:53:36Z INFO    verify: User agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36 ServiceNowDocsLinkCheck/1.0 (+https://github.com/ByThePowerOfCode/NowSupportLinkHealth)
+2026-12-31T22:53:39Z INFO    verify: [1/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=0a303c69474bc710d1a5ab29736d4361 (1926 ms) [Login-wall text visible]
+2026-12-31T22:53:41Z INFO    verify: [2/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=0d2295ee4721e2102c31b98a436d43ec (2311 ms) [Login-wall text visible]
+2026-12-31T22:53:41Z INFO    verify: [3/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=0e382d13477966102c31b98a436d43fa (2267 ms) [Login-wall text visible]
+2026-12-31T22:53:45Z INFO    verify: [4/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=124d33e697d4db980ed83bbe2153af66 (2182 ms) [Login-wall text visible]
+2026-12-31T22:53:45Z INFO    verify: [5/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=13fd98de1bfd6510a4de35df034bcbce (2351 ms) [Login-wall text visible]
+2026-12-31T22:53:49Z INFO    verify: [6/50] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=1bf707c5938fe550d9743f986cba10b9 (5390 ms)
+2026-12-31T22:53:50Z INFO    verify: [7/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=1df9d8bc93a82ad07c79b36d6cba1058 (2479 ms) [Login-wall text visible]
+2026-12-31T22:53:50Z INFO    verify: [8/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=1f87321d93507290d9743f986cba10c1 (2093 ms) [Login-wall text visible]
+2026-12-31T22:53:52Z INFO    verify: [9/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=269e049147e5aa503b05ff48436d433c (1813 ms) [Login-wall text visible]
+2026-12-31T22:53:54Z INFO    verify: [10/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=39f4e5cb47a9f250b6d8aa25126d43a0 (2278 ms) [Login-wall text visible]
+2026-12-31T22:53:54Z INFO    verify: [11/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=2dca1fe8db49a010190b1ea668961999 (2460 ms) [Login-wall text visible]
+2026-12-31T22:53:56Z INFO    verify: [12/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=3c08eadcdb556154fd8d2b69139619b3 (1735 ms) [Login-wall text visible]
+2026-12-31T22:53:59Z INFO    verify: [13/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=43cccf6483ca9a10cdbbc430feaad3d4 (2101 ms) [Login-wall text visible]
+2026-12-31T22:53:59Z INFO    verify: [14/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=43f8feb19318da10080af35d6cba1045 (2135 ms) [Login-wall text visible]
+2026-12-31T22:54:01Z INFO    verify: [15/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=4c606e1847030f1c3b05ff48436d434d (1719 ms) [Login-wall text visible]
+2026-12-31T22:54:05Z INFO    verify: [16/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=4fd37dbe4797f2102c31b98a436d430d (2383 ms) [Login-wall text visible]
+2026-12-31T22:54:05Z INFO    verify: [17/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=5165617f970aaa90f03d739c1253af67 (2411 ms) [Login-wall text visible]
+2026-12-31T22:54:06Z INFO    verify: [18/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=53f0493293922e5cd9743f986cba10a0 (2511 ms) [Login-wall text visible]
+2026-12-31T22:54:09Z INFO    verify: [19/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=57fcf86d97ed6650dfd73dae2153af59 (2462 ms) [Login-wall text visible]
+2026-12-31T22:54:10Z INFO    verify: [20/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=54128a784745f590b8a4aa25126d437c (2751 ms) [Login-wall text visible]
+2026-12-31T22:54:11Z INFO    verify: [21/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=5883b26493ca3a10d9743f986cba1060 (2443 ms) [Login-wall text visible]
+2026-12-31T22:54:15Z INFO    verify: [22/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=6460540047ee7a9048cb2920326d4302 (2700 ms) [Login-wall text visible]
+2026-12-31T22:54:15Z INFO    verify: [23/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=5a53149d97070654f03d739c1253afbb (2738 ms) [Login-wall text visible]
+2026-12-31T22:54:19Z INFO    verify: [24/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=6b25e68093d5ead0def533527cba1014 (1911 ms) [Login-wall text visible]
+2026-12-31T22:54:19Z INFO    verify: [25/50] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=68859e2147a0ae5448cb2920326d43fc (5696 ms)
+2026-12-31T22:54:20Z INFO    verify: [26/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=6ec3c13d93da3610080af35d6cba106e (2015 ms) [Login-wall text visible]
+2026-12-31T22:54:24Z INFO    verify: [27/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=77fb7ba7871736142d5cbbb5cebb35e9 (2088 ms) [Login-wall text visible]
+2026-12-31T22:54:26Z INFO    verify: [28/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=78c46dc7475b9a1048cb2920326d43aa (3347 ms) [Login-wall text visible]
+2026-12-31T22:54:27Z INFO    verify: [29/50] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=6fb0278147ab3a1027a3fac8736d4348 (6192 ms)
+2026-12-31T22:54:28Z INFO    verify: [30/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=7b5db29697bd8f5c0ed83bbe2153afc5 (1806 ms) [Login-wall text visible]
+2026-12-31T22:54:30Z INFO    verify: [31/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=8652717893a8ba94f538fb2d6cba1078 (1869 ms) [Login-wall text visible]
+2026-12-31T22:54:31Z INFO    verify: [32/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=87a1689247a34e1077748d01426d4308 (1925 ms) [Login-wall text visible]
+2026-12-31T22:54:33Z INFO    verify: [33/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=8a2b463c873aaadc57288519dabb354b (2211 ms) [Login-wall text visible]
+2026-12-31T22:54:33Z INFO    verify: [34/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=9648a9281b61b4100b8a9979b04bcb04 (2287 ms) [Login-wall text visible]
+2026-12-31T22:54:35Z INFO    verify: [35/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=a2a066bedb5155d0d0dc3feb68961951 (1766 ms) [Login-wall text visible]
+2026-12-31T22:54:37Z INFO    verify: [36/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=aa83b0a71b9dd9d038739979b04bcb6d (1807 ms) [Login-wall text visible]
+2026-12-31T22:54:39Z INFO    verify: [37/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=ac68a3a947901b582c31b98a436d435a (2423 ms) [Login-wall text visible]
+2026-12-31T22:54:39Z INFO    verify: [38/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=ace969cb47158f9811eaf24c736d435a (2379 ms) [Login-wall text visible]
+2026-12-31T22:54:40Z INFO    verify: [39/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=b5e4111cdba5d010feb1a851ca961909 (1960 ms) [Login-wall text visible]
+2026-12-31T22:54:44Z INFO    verify: [40/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=bc6d7df3477a8358a330b98a436d4353 (2166 ms) [Login-wall text visible]
+2026-12-31T22:54:45Z INFO    verify: [41/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=bd1205e7973e2e50f03d739c1253af2a (2797 ms) [Login-wall text visible]
+2026-12-31T22:54:46Z INFO    verify: [42/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=bf1399dedb7e0150e515c22305961986 (2202 ms) [Login-wall text visible]
+2026-12-31T22:54:49Z INFO    verify: [43/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=c2a6f4bf935a1ed0f538fb2d6cba10be (1944 ms) [Login-wall text visible]
+2026-12-31T22:54:51Z INFO    verify: [44/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=c849ba78c3b41fd4a9ea601bb00131d2 (2385 ms) [Login-wall text visible]
+2026-12-31T22:54:53Z INFO    verify: [45/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=c8e583b247af031027a3fac8736d4378 (1851 ms) [Login-wall text visible]
+2026-12-31T22:54:54Z INFO    verify: [46/50] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=c5700bf647dd9250f64de825126d43b0 (5632 ms)
+2026-12-31T22:54:55Z INFO    verify: [47/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=d5a3f9a693b3aa18d9743f986cba1094 (1780 ms) [Login-wall text visible]
+2026-12-31T22:54:58Z INFO    verify: [48/50] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=e59ab0ec4746dad077748d01426d43f2 (2357 ms) [Login-wall text visible]
+2026-12-31T22:55:00Z INFO    verify: [49/50] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=d67d3e71475d7a90f64de825126d4326 (5183 ms)
+2026-12-31T22:55:02Z INFO    verify: [50/50] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=e77c760797ecba9024a7739c1253af4f (4283 ms)
+2026-12-31T22:55:03Z INFO    verify: Status counts so far: {'Accessible': 6, 'Inaccessible': 44, 'Not found': 0, 'Error': 0, 'Redirect': 0}
+2026-12-31T22:55:03Z INFO    verify: All 50 unique URLs have a recorded status.
