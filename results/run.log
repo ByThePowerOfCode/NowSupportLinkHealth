@@ -102,3 +102,5 @@
 2026-12-31T22:55:02Z INFO    verify: [50/50] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=e77c760797ecba9024a7739c1253af4f (4283 ms)
 2026-12-31T22:55:03Z INFO    verify: Status counts so far: {'Accessible': 6, 'Inaccessible': 44, 'Not found': 0, 'Error': 0, 'Redirect': 0}
 2026-12-31T22:55:03Z INFO    verify: All 50 unique URLs have a recorded status.
+2026-12-31T22:55:18Z INFO    build: Wrote results/latest.json: 50 unique links, 129 occurrences, counts {'Accessible': 6, 'Inaccessible': 44, 'Not found': 0, 'Error': 0, 'Redirect': 0}
+2026-12-31T22:55:18Z WARNING build: Limited run (--limit 50): history and last_scanned_sha.txt were not updated.
