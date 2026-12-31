@@ -31,3 +31,15 @@
 2026-12-31T21:05:05Z INFO    verify: All 2 unique URLs have a recorded status.
 2026-12-31T21:05:18Z INFO    build: Wrote results/latest.json: 2 unique links, 33 occurrences, counts {'Accessible': 0, 'Inaccessible': 1, 'Not found': 0, 'Error': 1, 'Redirect': 0}
 2026-12-31T21:05:18Z WARNING build: Limited run (--limit 2): history and last_scanned_sha.txt were not updated.
+2026-12-31T22:47:00Z INFO    verify: Test run: limited to the first 5 unique URLs
+2026-12-31T22:47:00Z INFO    verify: Not resuming: discarding existing checkpoint /home/runner/work/NowSupportLinkHealth/NowSupportLinkHealth/results/partial/cdde164fcb10e84de911fd1c1d9d598efd6a30f3.jsonl
+2026-12-31T22:47:00Z INFO    verify: Commit cdde164fcb10: 5 unique URLs in scope, 0 already recorded, 5 to check
+2026-12-31T22:47:00Z WARNING verify: selectors.article_body_verified is false: confirm the article body selector against a known public article before trusting Accessible/Inaccessible counts.
+2026-12-31T22:47:00Z INFO    verify: User agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36 ServiceNowDocsLinkCheck/1.0 (+https://github.com/ByThePowerOfCode/NowSupportLinkHealth)
+2026-12-31T22:47:04Z INFO    verify: [1/5] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=0d2295ee4721e2102c31b98a436d43ec (2267 ms) [Login-wall text visible]
+2026-12-31T22:47:05Z INFO    verify: [2/5] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=0e382d13477966102c31b98a436d43fa (2369 ms) [Login-wall text visible]
+2026-12-31T22:47:05Z INFO    verify: [3/5] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=0a303c69474bc710d1a5ab29736d4361 (2291 ms) [Login-wall text visible]
+2026-12-31T22:47:09Z INFO    verify: [4/5] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=124d33e697d4db980ed83bbe2153af66 (1654 ms) [Login-wall text visible]
+2026-12-31T22:47:10Z INFO    verify: [5/5] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=13fd98de1bfd6510a4de35df034bcbce (1768 ms) [Login-wall text visible]
+2026-12-31T22:47:10Z INFO    verify: Status counts so far: {'Accessible': 0, 'Inaccessible': 5, 'Not found': 0, 'Error': 0, 'Redirect': 0}
+2026-12-31T22:47:10Z INFO    verify: All 5 unique URLs have a recorded status.
