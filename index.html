@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ServiceNowDocs KB link check</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <h1>ServiceNowDocs KB link check</h1>
+      <p class="lede">Every <code>support.servicenow.com/kb?</code> link in ServiceNowDocs, opened without signing in and classified by what an anonymous reader sees.</p>
+      <dl class="run-meta" id="run-meta" aria-live="polite">
+        <div><dt>Status</dt><dd>Loading results…</dd></div>
+      </dl>
+      <div id="banners"></div>
+    </div>
+  </header>
+
+  <main class="wrap" id="main" hidden>
+    <section aria-labelledby="summary-h">
+      <h2 id="summary-h">Summary of unique links</h2>
+      <div class="strip" id="strip" role="img"></div>
+      <ul class="cards" id="cards"></ul>
+    </section>
+
+    <section aria-labelledby="links-h">
+      <h2 id="links-h">Links by source location</h2>
+      <form class="filters" id="filters" onsubmit="return false">
+        <fieldset>
+          <legend>Status</legend>
+          <div id="status-options"></div>
+        </fieldset>
+        <label>Locale
+          <select id="f-locale"><option value="">All locales</option></select>
+        </label>
+        <label>Partial gate
+          <select id="f-partial">
+            <option value="">All</option>
+            <option value="yes">Partially gated</option>
+            <option value="no">Not gated</option>
+          </select>
+        </label>
+        <label class="grow">Search URL or source file
+          <input id="f-search" type="search" autocomplete="off" placeholder="e.g. KB0012345 or now-platform/">
+        </label>
+        <div class="actions">
+          <button type="button" id="reset">Reset filters</button>
+          <button type="button" id="export">Export CSV</button>
+        </div>
+      </form>
+      <p class="count" id="count" aria-live="polite"></p>
+      <div class="table-wrap">
+        <table id="links-table">
+          <thead><tr id="thead-row"></tr></thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+      <nav class="pager" id="pager" aria-label="Table pages"></nav>
+    </section>
+
+    <section aria-labelledby="trend-h">
+      <h2 id="trend-h">Trend</h2>
+      <p class="note">Unique links per status across the last 12 full scans.</p>
+      <div id="trend-chart"></div>
+      <div class="table-wrap"><table id="trend-table" class="compact"></table></div>
+    </section>
+  </main>
+
+  <p id="load-error" class="load-error" hidden></p>
+  <script src="app.js"></script>
+</body>
+</html>

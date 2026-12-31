@@ -1,0 +1,75 @@
+{
+  "target_repo": "ServiceNow/ServiceNowDocs",
+  "link_prefix": "https://support.servicenow.com/kb?",
+
+  "scan": {
+    "text_extensions": [".md", ".html", ".txt", ".json", ".yml", ".yaml", ".xml"],
+    "skip_dirs": [".git"],
+    "max_file_bytes": 26214400
+  },
+
+  "normalize": {
+    "trailing_punctuation": ".,;:!?*\\",
+    "keep_params": ["sys_kb_id", "id", "sysparm_article", "sys_id"],
+    "lowercase_value_params": ["sys_kb_id", "sys_id", "id"],
+    "uppercase_value_params": ["sysparm_article"]
+  },
+
+  "locale": {
+    "folders": ["australia", "brazil", "zurich", "yokohama", "xanadu", "washington"],
+    "code_pattern": "^[a-z]{2}[-_][a-z]{2}$"
+  },
+
+  "selectors": {
+    "article_body": [
+      ".kb-article-content",
+      ".kb-article-body",
+      "#articleContent",
+      "[ng-bind-html*='article']"
+    ],
+    "article_body_verified": false,
+    "article_body_min_chars": 40,
+    "unauth_container": ".kb-unauth-sign-in-container",
+    "partial_gate_container": ".kb-unauth-sign-in-inner-container"
+  },
+
+  "texts": {
+    "login_wall": "This article is available for logged in users",
+    "partial_gate": "Sign in for more!",
+    "not_found": [
+      "Article not found",
+      "This article does not exist",
+      "The article you are looking for",
+      "No results found"
+    ]
+  },
+
+  "timing": {
+    "total_wait_seconds": 45,
+    "poll_interval_ms": 500,
+    "networkidle_cap_ms": 5000,
+    "unauth_grace_seconds": 10,
+    "delay_min_seconds": 1,
+    "delay_max_seconds": 3,
+    "concurrency": 3,
+    "max_retries": 2,
+    "backoff_base_seconds": 5,
+    "rate_limit_cooldown_seconds": 120,
+    "abort_after_consecutive_errors": 25
+  },
+
+  "browser": {
+    "viewport_width": 1024,
+    "viewport_height": 768,
+    "locale": "en-US",
+    "user_agent_suffix": "ServiceNowDocsLinkCheck/1.0 (+https://github.com/YOUR_USER/YOUR_REPO)",
+    "block_resource_types": ["image", "media", "font"]
+  },
+
+  "redirect": {
+    "allowed_host": "support.servicenow.com",
+    "allowed_paths": ["/kb", "/kb/"],
+    "compare_params": ["sys_kb_id", "id"],
+    "missing_param_counts_as_change": true
+  }
+}

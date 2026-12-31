@@ -1,0 +1,76 @@
+name: check-upstream
+
+on:
+  schedule:
+    - cron: "23 7 * * 1"   # Mondays 07:23 UTC
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Scan even if the upstream commit is unchanged"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-upstream
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      should_scan: ${{ steps.decide.outputs.should_scan }}
+      upstream_sha: ${{ steps.decide.outputs.upstream_sha }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref }}
+
+      - name: Compare upstream default-branch HEAD with last scanned SHA
+        id: decide
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.force || 'false' }}
+        run: |
+          set -euo pipefail
+          repo=$(jq -er '.target_repo' config.json)
+          branch=$(gh api "repos/${repo}" --jq '.default_branch')
+          sha=$(gh api "repos/${repo}/commits/${branch}" --jq '.sha')
+          last=""
+          if [ -f results/last_scanned_sha.txt ]; then
+            last=$(tr -d '[:space:]' < results/last_scanned_sha.txt)
+          fi
+
+          if [ "${FORCE}" = "true" ]; then
+            should=true; reason="manual dispatch with force=true"
+          elif [ "${sha}" != "${last}" ]; then
+            should=true; reason="upstream changed (${last:-none} -> ${sha})"
+          else
+            should=false; reason="upstream unchanged at ${sha}"
+          fi
+
+          echo "should_scan=${should}" >> "$GITHUB_OUTPUT"
+          echo "upstream_sha=${sha}" >> "$GITHUB_OUTPUT"
+          {
+            echo "### Upstream check"
+            echo "- Repository: \`${repo}\` (default branch \`${branch}\`)"
+            echo "- Upstream HEAD: \`${sha}\`"
+            echo "- Last scanned: \`${last:-none}\`"
+            echo "- Decision: **scan=${should}** (${reason})"
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "Decision: scan=${should} (${reason})"
+
+  scan:
+    needs: check
+    if: needs.check.outputs.should_scan == 'true'
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/scan.yml
+    with:
+      limit: "0"
+      resume: false

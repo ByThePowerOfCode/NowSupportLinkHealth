@@ -1,0 +1,162 @@
+name: scan
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Check only the first N unique links (0 = all). Limited runs do not update history or last_scanned_sha."
+        type: string
+        default: "0"
+      resume:
+        description: "Resume from results/partial/<sha>.jsonl left by an earlier run"
+        type: boolean
+        default: false
+  workflow_call:
+    inputs:
+      limit:
+        type: string
+        default: "0"
+        required: false
+      resume:
+        type: boolean
+        default: false
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: kb-link-scan
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    outputs:
+      sha: ${{ steps.extract.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref }}
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Validate limit input
+        env:
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          if ! [[ "${LIMIT:-0}" =~ ^[0-9]+$ ]]; then
+            echo "::error::limit must be a non-negative integer (got '${LIMIT}')"
+            exit 1
+          fi
+
+      - name: Clone ServiceNowDocs and extract links
+        id: extract
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/extract_links.py --out work/extraction.json
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extraction
+          path: work/extraction.json
+          retention-days: 14
+          if-no-files-found: error
+
+  verify:
+    needs: extract
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    outputs:
+      complete: ${{ steps.pass.outputs.complete }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref }}
+      - id: pass
+        uses: ./.github/actions/verify-pass
+        with:
+          limit: ${{ inputs.limit }}
+          resume: ${{ inputs.resume }}
+          max_minutes: "320"
+          fail_if_incomplete: "false"
+
+  # Second 6-hour runner, used only if the first pass hit its time budget.
+  verify-continue:
+    needs: [extract, verify]
+    if: needs.verify.outputs.complete == 'false'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    outputs:
+      complete: ${{ steps.pass.outputs.complete }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref }}
+      - id: pass
+        uses: ./.github/actions/verify-pass
+        with:
+          limit: ${{ inputs.limit }}
+          resume: "true"
+          max_minutes: "320"
+          fail_if_incomplete: "true"
+
+  build:
+    needs: [extract, verify, verify-continue]
+    if: >-
+      always() &&
+      needs.extract.result == 'success' &&
+      needs.verify.result == 'success' &&
+      (needs.verify.outputs.complete == 'true' || needs.verify-continue.result == 'success')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref }}
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - uses: actions/download-artifact@v5
+        with:
+          name: extraction
+          path: work
+
+      - name: Build results
+        env:
+          LIMIT: ${{ inputs.limit }}
+        run: python scripts/build_results.py --extraction work/extraction.json --limit "${LIMIT:-0}"
+
+      - name: Commit results
+        run: bash scripts/commit_results.sh "Link-check results for ServiceNowDocs ${{ needs.extract.outputs.sha }}"
+
+      - name: Assemble Pages site
+        run: |
+          mkdir -p _site/data
+          cp -r docs/. _site/
+          cp results/latest.json _site/data/latest.json
+          cp results/history/index.json _site/data/history.json
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
