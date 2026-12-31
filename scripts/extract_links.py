@@ -159,7 +159,7 @@ def extract(root: Path, repo: str, sha: str, cfg: dict[str, Any]) -> tuple[list[
                 continue
             for match in pattern.finditer(line):
                 raw = match.group(0)
-                normalized, dropped = common.normalize_url(raw, cfg)
+                normalized, dropped = common.normalize_url(unescape_markdown(raw), cfg)  # CHANGED
                 dropped_params.update(dropped)
                 if "?" not in normalized:
                     log.warning("%s:%d link has no article identifier after normalization: %s", rel_posix, line_number, raw)
