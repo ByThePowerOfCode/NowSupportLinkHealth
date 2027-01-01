@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "file": "2027-01-01.json",
+  "scan_date": "2027-01-01T00:16:48Z",
+  "commit_sha": "cdde164fcb10e84de911fd1c1d9d598efd6a30f3",
+  "total_unique_links": 716,
+  "total_occurrences": 3400,
+  "counts": {
+   "Accessible": 303,
+   "Inaccessible": 409,
+   "Not found": 0,
+   "Error": 3,
+   "Redirect": 1
+  },
+  "partial_gate_count": 302
+ }
+]

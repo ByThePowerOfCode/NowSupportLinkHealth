@@ -832,3 +832,6 @@
 2027-01-01T00:16:36Z INFO    verify: [716/716] Error        https://support.servicenow.com/kb?id=kb_home (45002 ms) [No article body, login wall, or not-found message within 45s]
 2027-01-01T00:16:36Z INFO    verify: Status counts so far: {'Accessible': 303, 'Inaccessible': 409, 'Not found': 0, 'Error': 3, 'Redirect': 1}
 2027-01-01T00:16:36Z INFO    verify: All 716 unique URLs have a recorded status.
+2027-01-01T00:16:48Z INFO    build: Wrote results/latest.json: 716 unique links, 3400 occurrences, counts {'Accessible': 303, 'Inaccessible': 409, 'Not found': 0, 'Error': 3, 'Redirect': 1}
+2027-01-01T00:16:48Z INFO    build: Removed 1 screenshots no longer referenced
+2027-01-01T00:16:48Z INFO    build: Wrote 2027-01-01.json (1 runs in history) and updated last_scanned_sha.txt to cdde164fcb10
