@@ -104,3 +104,731 @@
 2026-12-31T22:55:03Z INFO    verify: All 50 unique URLs have a recorded status.
 2026-12-31T22:55:18Z INFO    build: Wrote results/latest.json: 50 unique links, 129 occurrences, counts {'Accessible': 6, 'Inaccessible': 44, 'Not found': 0, 'Error': 0, 'Redirect': 0}
 2026-12-31T22:55:18Z WARNING build: Limited run (--limit 50): history and last_scanned_sha.txt were not updated.
+2026-12-31T23:52:22Z INFO    verify: Not resuming: discarding existing checkpoint /home/runner/work/NowSupportLinkHealth/NowSupportLinkHealth/results/partial/cdde164fcb10e84de911fd1c1d9d598efd6a30f3.jsonl
+2026-12-31T23:52:22Z INFO    verify: Commit cdde164fcb10: 716 unique URLs in scope, 0 already recorded, 716 to check
+2026-12-31T23:52:22Z WARNING verify: selectors.article_body_verified is false: confirm the article body selector against a known public article before trusting Accessible/Inaccessible counts.
+2026-12-31T23:52:23Z INFO    verify: User agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36 ServiceNowDocsLinkCheck/1.0 (+https://github.com/ByThePowerOfCode/NowSupportLinkHealth)
+2026-12-31T23:52:27Z INFO    verify: [1/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=0d2295ee4721e2102c31b98a436d43ec (2221 ms) [Login-wall text visible]
+2026-12-31T23:52:27Z INFO    verify: [2/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=0e382d13477966102c31b98a436d43fa (1957 ms) [Login-wall text visible]
+2026-12-31T23:52:27Z INFO    verify: [3/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=0a303c69474bc710d1a5ab29736d4361 (2051 ms) [Login-wall text visible]
+2026-12-31T23:52:31Z INFO    verify: [4/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=124d33e697d4db980ed83bbe2153af66 (1683 ms) [Login-wall text visible]
+2026-12-31T23:52:32Z INFO    verify: [5/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=13fd98de1bfd6510a4de35df034bcbce (1719 ms) [Login-wall text visible]
+2026-12-31T23:52:34Z INFO    verify: [6/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=1bf707c5938fe550d9743f986cba10b9 (5039 ms)
+2026-12-31T23:52:35Z INFO    verify: [7/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=1df9d8bc93a82ad07c79b36d6cba1058 (1465 ms) [Login-wall text visible]
+2026-12-31T23:52:36Z INFO    verify: [8/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=1f87321d93507290d9743f986cba10c1 (1519 ms) [Login-wall text visible]
+2026-12-31T23:52:37Z INFO    verify: [9/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=269e049147e5aa503b05ff48436d433c (1586 ms) [Login-wall text visible]
+2026-12-31T23:52:39Z INFO    verify: [10/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=2dca1fe8db49a010190b1ea668961999 (1614 ms) [Login-wall text visible]
+2026-12-31T23:52:39Z INFO    verify: [11/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=39f4e5cb47a9f250b6d8aa25126d43a0 (1582 ms) [Login-wall text visible]
+2026-12-31T23:52:41Z INFO    verify: [12/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=3c08eadcdb556154fd8d2b69139619b3 (1810 ms) [Login-wall text visible]
+2026-12-31T23:52:42Z INFO    verify: [13/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=43f8feb19318da10080af35d6cba1045 (1658 ms) [Login-wall text visible]
+2026-12-31T23:52:42Z INFO    verify: [14/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=43cccf6483ca9a10cdbbc430feaad3d4 (1688 ms) [Login-wall text visible]
+2026-12-31T23:52:44Z INFO    verify: [15/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=4c606e1847030f1c3b05ff48436d434d (1442 ms) [Login-wall text visible]
+2026-12-31T23:52:46Z INFO    verify: [16/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=5165617f970aaa90f03d739c1253af67 (1795 ms) [Login-wall text visible]
+2026-12-31T23:52:46Z INFO    verify: [17/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=4fd37dbe4797f2102c31b98a436d430d (1587 ms) [Login-wall text visible]
+2026-12-31T23:52:47Z INFO    verify: [18/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=53f0493293922e5cd9743f986cba10a0 (1397 ms) [Login-wall text visible]
+2026-12-31T23:52:50Z INFO    verify: [19/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=54128a784745f590b8a4aa25126d437c (1742 ms) [Login-wall text visible]
+2026-12-31T23:52:50Z INFO    verify: [20/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=57fcf86d97ed6650dfd73dae2153af59 (1778 ms) [Login-wall text visible]
+2026-12-31T23:52:51Z INFO    verify: [21/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=5883b26493ca3a10d9743f986cba1060 (1410 ms) [Login-wall text visible]
+2026-12-31T23:52:54Z INFO    verify: [22/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=6460540047ee7a9048cb2920326d4302 (1672 ms) [Login-wall text visible]
+2026-12-31T23:52:54Z INFO    verify: [23/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=5a53149d97070654f03d739c1253afbb (1818 ms) [Login-wall text visible]
+2026-12-31T23:52:58Z INFO    verify: [24/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=6b25e68093d5ead0def533527cba1014 (1750 ms) [Login-wall text visible]
+2026-12-31T23:52:58Z INFO    verify: [25/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=6ec3c13d93da3610080af35d6cba106e (1609 ms) [Login-wall text visible]
+2026-12-31T23:52:58Z INFO    verify: [26/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=68859e2147a0ae5448cb2920326d43fc (4935 ms)
+2026-12-31T23:53:02Z INFO    verify: [27/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=77fb7ba7871736142d5cbbb5cebb35e9 (2120 ms) [Login-wall text visible]
+2026-12-31T23:53:02Z INFO    verify: [28/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=78c46dc7475b9a1048cb2920326d43aa (1944 ms) [Login-wall text visible]
+2026-12-31T23:53:05Z INFO    verify: [29/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=6fb0278147ab3a1027a3fac8736d4348 (4411 ms)
+2026-12-31T23:53:05Z INFO    verify: [30/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=7b5db29697bd8f5c0ed83bbe2153afc5 (1545 ms) [Login-wall text visible]
+2026-12-31T23:53:06Z INFO    verify: [31/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=8652717893a8ba94f538fb2d6cba1078 (1578 ms) [Login-wall text visible]
+2026-12-31T23:53:08Z INFO    verify: [32/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=8a2b463c873aaadc57288519dabb354b (1622 ms) [Login-wall text visible]
+2026-12-31T23:53:09Z INFO    verify: [33/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=87a1689247a34e1077748d01426d4308 (1799 ms) [Login-wall text visible]
+2026-12-31T23:53:09Z INFO    verify: [34/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=9648a9281b61b4100b8a9979b04bcb04 (1741 ms) [Login-wall text visible]
+2026-12-31T23:53:12Z INFO    verify: [35/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=a2a066bedb5155d0d0dc3feb68961951 (1539 ms) [Login-wall text visible]
+2026-12-31T23:53:12Z INFO    verify: [36/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=ac68a3a947901b582c31b98a436d435a (1643 ms) [Login-wall text visible]
+2026-12-31T23:53:13Z INFO    verify: [37/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=aa83b0a71b9dd9d038739979b04bcb6d (1496 ms) [Login-wall text visible]
+2026-12-31T23:53:15Z INFO    verify: [38/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=b5e4111cdba5d010feb1a851ca961909 (1474 ms) [Login-wall text visible]
+2026-12-31T23:53:16Z INFO    verify: [39/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=ace969cb47158f9811eaf24c736d435a (1501 ms) [Login-wall text visible]
+2026-12-31T23:53:18Z INFO    verify: [40/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=bc6d7df3477a8358a330b98a436d4353 (1505 ms) [Login-wall text visible]
+2026-12-31T23:53:19Z INFO    verify: [41/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=bd1205e7973e2e50f03d739c1253af2a (1498 ms) [Login-wall text visible]
+2026-12-31T23:53:19Z INFO    verify: [42/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=bf1399dedb7e0150e515c22305961986 (1632 ms) [Login-wall text visible]
+2026-12-31T23:53:20Z INFO    verify: [43/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=c2a6f4bf935a1ed0f538fb2d6cba10be (1496 ms) [Login-wall text visible]
+2026-12-31T23:53:23Z INFO    verify: [44/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=c849ba78c3b41fd4a9ea601bb00131d2 (1426 ms) [Login-wall text visible]
+2026-12-31T23:53:24Z INFO    verify: [45/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=c8e583b247af031027a3fac8736d4378 (1395 ms) [Login-wall text visible]
+2026-12-31T23:53:24Z INFO    verify: [46/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=c5700bf647dd9250f64de825126d43b0 (4455 ms)
+2026-12-31T23:53:26Z INFO    verify: [47/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=d5a3f9a693b3aa18d9743f986cba1094 (1470 ms) [Login-wall text visible]
+2026-12-31T23:53:29Z INFO    verify: [48/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=e59ab0ec4746dad077748d01426d43f2 (1624 ms) [Login-wall text visible]
+2026-12-31T23:53:30Z INFO    verify: [49/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=d67d3e71475d7a90f64de825126d4326 (4090 ms)
+2026-12-31T23:53:33Z INFO    verify: [50/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=e8d7cc82475aba90b7832920326d4362 (1561 ms) [Login-wall text visible]
+2026-12-31T23:53:33Z INFO    verify: [51/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=ec531aab47a48794b6d8aa25126d4322 (1571 ms) [Login-wall text visible]
+2026-12-31T23:53:35Z INFO    verify: [52/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=e77c760797ecba9024a7739c1253af4f (7169 ms)
+2026-12-31T23:53:38Z INFO    verify: [53/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=ef0c61718348c3d0cdbbc430feaad32e (1905 ms) [Login-wall text visible]
+2026-12-31T23:53:38Z INFO    verify: [54/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=ee4a9d9a833b5690cdbbc430feaad3ac (1923 ms) [Login-wall text visible]
+2026-12-31T23:53:38Z INFO    verify: [55/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=ef634dac83935610cdbbc430feaad3d9 (1927 ms) [Login-wall text visible]
+2026-12-31T23:53:42Z INFO    verify: [56/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=ffed91cd93ff2690f538fb2d6cba1047 (1558 ms) [Login-wall text visible]
+2026-12-31T23:53:45Z INFO    verify: [57/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0520595 (4941 ms)
+2026-12-31T23:53:49Z INFO    verify: [58/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0524472 (1377 ms) [Login-wall text visible]
+2026-12-31T23:53:50Z INFO    verify: [59/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0521382 (7094 ms)
+2026-12-31T23:53:50Z INFO    verify: [60/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sys_kb_id=kb1648891 (11460 ms) [Sign-in container visible and no article body]
+2026-12-31T23:53:53Z INFO    verify: [61/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0529413 (1771 ms) [Login-wall text visible]
+2026-12-31T23:53:56Z INFO    verify: [62/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0529411 (5272 ms)
+2026-12-31T23:53:57Z INFO    verify: [63/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0535129 (5083 ms)
+2026-12-31T23:54:04Z INFO    verify: [64/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0540193 (5173 ms)
+2026-12-31T23:54:04Z INFO    verify: [65/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0535456 (5580 ms)
+2026-12-31T23:54:07Z INFO    verify: [66/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0546686 (1397 ms) [Login-wall text visible]
+2026-12-31T23:54:14Z INFO    verify: [67/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0547253 (6948 ms)
+2026-12-31T23:54:14Z INFO    verify: [68/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0547260 (5098 ms)
+2026-12-31T23:54:19Z INFO    verify: [69/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0549828 (4251 ms)
+2026-12-31T23:54:20Z INFO    verify: [70/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0547262 (4958 ms)
+2026-12-31T23:54:27Z INFO    verify: [71/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0549830 (5631 ms)
+2026-12-31T23:54:28Z INFO    verify: [72/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0549834 (5301 ms)
+2026-12-31T23:54:30Z INFO    verify: [73/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0563731 (1637 ms) [Login-wall text visible]
+2026-12-31T23:54:32Z INFO    verify: [74/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0563847 (1422 ms) [Login-wall text visible]
+2026-12-31T23:54:38Z INFO    verify: [75/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0564282 (4180 ms)
+2026-12-31T23:54:40Z INFO    verify: [76/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0564067 (6983 ms)
+2026-12-31T23:54:41Z WARNING verify: Attempt 1/3 failed for https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0535145 (No article body, login wall, or not-found message within 45s); retrying in 6s
+2026-12-31T23:54:45Z INFO    verify: [77/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0564283 (4132 ms)
+2026-12-31T23:54:47Z INFO    verify: [78/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0564981 (5040 ms)
+2026-12-31T23:54:51Z INFO    verify: [79/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0595227 (4406 ms)
+2026-12-31T23:54:53Z INFO    verify: [80/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0596671 (4680 ms)
+2026-12-31T23:54:56Z INFO    verify: [81/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0597639 (1605 ms) [Login-wall text visible]
+2026-12-31T23:54:57Z INFO    verify: [82/716] Redirect     https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0597477 (4652 ms) ['id' changed from kb_article_view to known_error_portal]
+2026-12-31T23:54:59Z INFO    verify: [83/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0598275 (1632 ms) [Login-wall text visible]
+2026-12-31T23:55:00Z INFO    verify: [84/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0610412 (1517 ms) [Login-wall text visible]
+2026-12-31T23:55:02Z INFO    verify: [85/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0610413 (1415 ms) [Login-wall text visible]
+2026-12-31T23:55:04Z INFO    verify: [86/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0610414 (1694 ms) [Login-wall text visible]
+2026-12-31T23:55:08Z INFO    verify: [87/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0610454 (4870 ms)
+2026-12-31T23:55:13Z INFO    verify: [88/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0621289 (6911 ms)
+2026-12-31T23:55:14Z INFO    verify: [89/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0621516 (4603 ms)
+2026-12-31T23:55:20Z INFO    verify: [90/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0621529 (4775 ms)
+2026-12-31T23:55:21Z INFO    verify: [91/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0621531 (4991 ms)
+2026-12-31T23:55:26Z INFO    verify: [92/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0621616 (1518 ms) [Login-wall text visible]
+2026-12-31T23:55:26Z INFO    verify: [93/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0621576 (4148 ms)
+2026-12-31T23:55:30Z INFO    verify: [94/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0621670 (1650 ms) [Login-wall text visible]
+2026-12-31T23:55:33Z INFO    verify: [95/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0621669 (4832 ms)
+2026-12-31T23:55:35Z WARNING verify: Attempt 2/3 failed for https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0535145 (No article body, login wall, or not-found message within 45s); retrying in 15s
+2026-12-31T23:55:37Z INFO    verify: [96/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0621889 (4702 ms)
+2026-12-31T23:55:40Z INFO    verify: [97/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0621962 (4510 ms)
+2026-12-31T23:55:44Z INFO    verify: [98/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0622808 (4521 ms)
+2026-12-31T23:55:47Z INFO    verify: [99/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0623031 (4965 ms)
+2026-12-31T23:55:48Z INFO    verify: [100/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0623354 (1495 ms) [Login-wall text visible]
+2026-12-31T23:55:54Z INFO    verify: [101/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0623502 (4726 ms)
+2026-12-31T23:55:54Z INFO    verify: [102/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0634588 (5159 ms)
+2026-12-31T23:56:01Z INFO    verify: [103/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0657528 (4958 ms)
+2026-12-31T23:56:01Z INFO    verify: [104/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0656366 (4980 ms)
+2026-12-31T23:56:07Z INFO    verify: [105/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0678767 (4483 ms)
+2026-12-31T23:56:08Z INFO    verify: [106/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0678054 (5452 ms)
+2026-12-31T23:56:12Z INFO    verify: [107/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0679998 (4181 ms)
+2026-12-31T23:56:15Z INFO    verify: [108/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0681861 (4699 ms)
+2026-12-31T23:56:19Z INFO    verify: [109/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0687717 (4139 ms)
+2026-12-31T23:56:23Z INFO    verify: [110/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0691430 (5311 ms)
+2026-12-31T23:56:27Z INFO    verify: [111/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0691439 (6864 ms)
+2026-12-31T23:56:29Z INFO    verify: [112/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0694711 (4887 ms)
+2026-12-31T23:56:31Z INFO    verify: [113/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0697352 (1378 ms) [Login-wall text visible]
+2026-12-31T23:56:35Z INFO    verify: [114/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0711956 (4636 ms)
+2026-12-31T23:56:36Z INFO    verify: [115/716] Error        https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0535145 (45002 ms) [No article body, login wall, or not-found message within 45s]
+2026-12-31T23:56:40Z INFO    verify: [116/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0712569 (6885 ms)
+2026-12-31T23:56:43Z INFO    verify: [117/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0715621 (5331 ms)
+2026-12-31T23:56:43Z INFO    verify: [118/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0715422 (4873 ms)
+2026-12-31T23:56:49Z INFO    verify: [119/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0716414 (5113 ms)
+2026-12-31T23:56:49Z INFO    verify: [120/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0716268 (5112 ms)
+2026-12-31T23:56:49Z INFO    verify: [121/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0715934 (6929 ms)
+2026-12-31T23:56:55Z INFO    verify: [122/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0716592 (4666 ms)
+2026-12-31T23:56:56Z INFO    verify: [123/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0716626 (5156 ms)
+2026-12-31T23:56:56Z INFO    verify: [124/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0718101 (5105 ms)
+2026-12-31T23:57:01Z INFO    verify: [125/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0721360 (5136 ms)
+2026-12-31T23:57:02Z INFO    verify: [126/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0722455 (5202 ms)
+2026-12-31T23:57:03Z INFO    verify: [127/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0722909 (4769 ms)
+2026-12-31T23:57:04Z INFO    verify: [128/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0726312 (1404 ms) [Login-wall text visible]
+2026-12-31T23:57:06Z INFO    verify: [129/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0727967 (1451 ms) [Login-wall text visible]
+2026-12-31T23:57:07Z INFO    verify: [130/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0743854 (1567 ms) [Login-wall text visible]
+2026-12-31T23:57:11Z INFO    verify: [131/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0745101 (1700 ms) [Login-wall text visible]
+2026-12-31T23:57:11Z INFO    verify: [132/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0744521 (5021 ms)
+2026-12-31T23:57:13Z INFO    verify: [133/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0746219 (4946 ms)
+2026-12-31T23:57:14Z INFO    verify: [134/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0746875 (1631 ms) [Login-wall text visible]
+2026-12-31T23:57:14Z INFO    verify: [135/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0746309 (1674 ms) [Login-wall text visible]
+2026-12-31T23:57:18Z INFO    verify: [136/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0747679 (1838 ms) [Login-wall text visible]
+2026-12-31T23:57:20Z INFO    verify: [137/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0748149 (1441 ms) [Login-wall text visible]
+2026-12-31T23:57:21Z INFO    verify: [138/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0747432 (4833 ms)
+2026-12-31T23:57:21Z INFO    verify: [139/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0747334 (5328 ms)
+2026-12-31T23:57:25Z INFO    verify: [140/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0748969 (2007 ms) [Login-wall text visible]
+2026-12-31T23:57:28Z INFO    verify: [141/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0749585 (5231 ms)
+2026-12-31T23:57:29Z INFO    verify: [142/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0751715 (7089 ms)
+2026-12-31T23:57:32Z INFO    verify: [143/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0752404 (4577 ms)
+2026-12-31T23:57:34Z INFO    verify: [144/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0754247 (4729 ms)
+2026-12-31T23:57:35Z INFO    verify: [145/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0754834 (4026 ms)
+2026-12-31T23:57:38Z INFO    verify: [146/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0756504 (1788 ms) [Login-wall text visible]
+2026-12-31T23:57:39Z INFO    verify: [147/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0755061 (4864 ms)
+2026-12-31T23:57:41Z INFO    verify: [148/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0755063 (5015 ms)
+2026-12-31T23:57:42Z INFO    verify: [149/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0760283 (1676 ms) [Login-wall text visible]
+2026-12-31T23:57:45Z INFO    verify: [150/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0759251 (4423 ms)
+2026-12-31T23:57:45Z INFO    verify: [151/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0778195 (1430 ms) [Login-wall text visible]
+2026-12-31T23:57:46Z INFO    verify: [152/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0777770 (4236 ms)
+2026-12-31T23:57:47Z INFO    verify: [153/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0778299 (1429 ms) [Login-wall text visible]
+2026-12-31T23:57:51Z INFO    verify: [154/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0782052 (1428 ms) [Login-wall text visible]
+2026-12-31T23:57:51Z INFO    verify: [155/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0779885 (4640 ms)
+2026-12-31T23:57:53Z INFO    verify: [156/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0780988 (4928 ms)
+2026-12-31T23:57:58Z INFO    verify: [157/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0782183 (4915 ms)
+2026-12-31T23:57:58Z INFO    verify: [158/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0784201 (5012 ms)
+2026-12-31T23:58:00Z INFO    verify: [159/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0788099 (1467 ms) [Login-wall text visible]
+2026-12-31T23:58:03Z INFO    verify: [160/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0786475 (6962 ms)
+2026-12-31T23:58:04Z INFO    verify: [161/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0789788 (1515 ms) [Login-wall text visible]
+2026-12-31T23:58:06Z INFO    verify: [162/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0789119 (4908 ms)
+2026-12-31T23:58:06Z INFO    verify: [163/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0790305 (1379 ms) [Login-wall text visible]
+2026-12-31T23:58:10Z INFO    verify: [164/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0790932 (4474 ms)
+2026-12-31T23:58:14Z INFO    verify: [165/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0792632 (6938 ms)
+2026-12-31T23:58:15Z INFO    verify: [166/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0792431 (7066 ms)
+2026-12-31T23:58:17Z INFO    verify: [167/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0813083 (4662 ms)
+2026-12-31T23:58:22Z INFO    verify: [168/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0813304 (4925 ms)
+2026-12-31T23:58:22Z INFO    verify: [169/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0813330 (4894 ms)
+2026-12-31T23:58:23Z INFO    verify: [170/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0814884 (4192 ms)
+2026-12-31T23:58:27Z INFO    verify: [171/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0816088 (1848 ms) [Login-wall text visible]
+2026-12-31T23:58:28Z INFO    verify: [172/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0817996 (4651 ms)
+2026-12-31T23:58:29Z INFO    verify: [173/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0818277 (4342 ms)
+2026-12-31T23:58:31Z INFO    verify: [174/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0818363 (1542 ms) [Login-wall text visible]
+2026-12-31T23:58:35Z INFO    verify: [175/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0819409 (4805 ms)
+2026-12-31T23:58:35Z INFO    verify: [176/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0819618 (4238 ms)
+2026-12-31T23:58:37Z INFO    verify: [177/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0820691 (4599 ms)
+2026-12-31T23:58:39Z INFO    verify: [178/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0820838 (1678 ms) [Login-wall text visible]
+2026-12-31T23:58:42Z INFO    verify: [179/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0821154 (4225 ms)
+2026-12-31T23:58:43Z INFO    verify: [180/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0821511 (1399 ms) [Login-wall text visible]
+2026-12-31T23:58:44Z INFO    verify: [181/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0821436 (4145 ms)
+2026-12-31T23:58:45Z INFO    verify: [182/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0824441 (1461 ms) [Login-wall text visible]
+2026-12-31T23:58:49Z INFO    verify: [183/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0824810 (4177 ms)
+2026-12-31T23:58:50Z INFO    verify: [184/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0825391 (4329 ms)
+2026-12-31T23:58:51Z INFO    verify: [185/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0827153 (4586 ms)
+2026-12-31T23:58:52Z INFO    verify: [186/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0829093 (1393 ms) [Login-wall text visible]
+2026-12-31T23:58:56Z INFO    verify: [187/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0831613 (1442 ms) [Login-wall text visible]
+2026-12-31T23:58:57Z INFO    verify: [188/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0829187 (4790 ms)
+2026-12-31T23:58:58Z INFO    verify: [189/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0829289 (4789 ms)
+2026-12-31T23:58:59Z INFO    verify: [190/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0832567 (1378 ms) [Login-wall text visible]
+2026-12-31T23:59:03Z INFO    verify: [191/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0832690 (4573 ms)
+2026-12-31T23:59:04Z INFO    verify: [192/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0854603 (4248 ms)
+2026-12-31T23:59:06Z INFO    verify: [193/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0852458 (4852 ms)
+2026-12-31T23:59:10Z INFO    verify: [194/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0855277 (4638 ms)
+2026-12-31T23:59:11Z INFO    verify: [195/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0859922 (3974 ms)
+2026-12-31T23:59:14Z INFO    verify: [196/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0856498 (6478 ms)
+2026-12-31T23:59:16Z INFO    verify: [197/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0860203 (4186 ms)
+2026-12-31T23:59:17Z INFO    verify: [198/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0861670 (1608 ms) [Login-wall text visible]
+2026-12-31T23:59:18Z INFO    verify: [199/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0860486 (4058 ms)
+2026-12-31T23:59:23Z INFO    verify: [200/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0863634 (4597 ms)
+2026-12-31T23:59:23Z INFO    verify: [201/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0864247 (4823 ms)
+2026-12-31T23:59:24Z INFO    verify: [202/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0864769 (5037 ms)
+2026-12-31T23:59:27Z INFO    verify: [203/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0866319 (1550 ms) [Login-wall text visible]
+2026-12-31T23:59:30Z INFO    verify: [204/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0867515 (1420 ms) [Login-wall text visible]
+2026-12-31T23:59:31Z INFO    verify: [205/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0866860 (5083 ms)
+2026-12-31T23:59:31Z INFO    verify: [206/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0867184 (5326 ms)
+2026-12-31T23:59:38Z INFO    verify: [207/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0867669 (5204 ms)
+2026-12-31T23:59:38Z INFO    verify: [208/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0870329 (4416 ms)
+2026-12-31T23:59:39Z INFO    verify: [209/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0867751 (5073 ms)
+2026-12-31T23:59:41Z INFO    verify: [210/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0870860 (1590 ms) [Login-wall text visible]
+2026-12-31T23:59:42Z INFO    verify: [211/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0952509 (1540 ms) [Login-wall text visible]
+2026-12-31T23:59:44Z INFO    verify: [212/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0952456 (4283 ms)
+2026-12-31T23:59:45Z INFO    verify: [213/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0952557 (1511 ms) [Login-wall text visible]
+2026-12-31T23:59:45Z INFO    verify: [214/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0952875 (1525 ms) [Login-wall text visible]
+2026-12-31T23:59:50Z INFO    verify: [215/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0953693 (1747 ms) [Login-wall text visible]
+2026-12-31T23:59:52Z INFO    verify: [216/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0953615 (6198 ms)
+2026-12-31T23:59:53Z INFO    verify: [217/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0955939 (1362 ms) [Login-wall text visible]
+2026-12-31T23:59:59Z INFO    verify: [218/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0954507 (11523 ms) [Sign-in container visible and no article body]
+2027-01-01T00:00:00Z INFO    verify: [219/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0957144 (5120 ms)
+2027-01-01T00:00:00Z INFO    verify: [220/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0957760 (4293 ms)
+2027-01-01T00:00:04Z INFO    verify: [221/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0959484 (1704 ms) [Login-wall text visible]
+2027-01-01T00:00:06Z INFO    verify: [222/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0958768 (5109 ms)
+2027-01-01T00:00:06Z INFO    verify: [223/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0957891 (6108 ms)
+2027-01-01T00:00:10Z INFO    verify: [224/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0960667 (1727 ms) [Login-wall text visible]
+2027-01-01T00:00:11Z INFO    verify: [225/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0960364 (4354 ms)
+2027-01-01T00:00:13Z INFO    verify: [226/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0961378 (1424 ms) [Login-wall text visible]
+2027-01-01T00:00:13Z INFO    verify: [227/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0960404 (5092 ms)
+2027-01-01T00:00:18Z INFO    verify: [228/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0961449 (4585 ms)
+2027-01-01T00:00:20Z INFO    verify: [229/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0963526 (5039 ms)
+2027-01-01T00:00:21Z INFO    verify: [230/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0963959 (4601 ms)
+2027-01-01T00:00:21Z INFO    verify: [231/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0965218 (1471 ms) [Login-wall text visible]
+2027-01-01T00:00:27Z INFO    verify: [232/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0965707 (4871 ms)
+2027-01-01T00:00:27Z INFO    verify: [233/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0966373 (4519 ms)
+2027-01-01T00:00:28Z INFO    verify: [234/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0965712 (4428 ms)
+2027-01-01T00:00:31Z INFO    verify: [235/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0966823 (2067 ms) [Login-wall text visible]
+2027-01-01T00:00:31Z INFO    verify: [236/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0966600 (2098 ms) [Login-wall text visible]
+2027-01-01T00:00:34Z INFO    verify: [237/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0966931 (4999 ms)
+2027-01-01T00:00:37Z INFO    verify: [238/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0993701 (5054 ms)
+2027-01-01T00:00:39Z INFO    verify: [239/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0993615 (4709 ms)
+2027-01-01T00:00:41Z INFO    verify: [240/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0993718 (4579 ms)
+2027-01-01T00:00:42Z INFO    verify: [241/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0993763 (1652 ms) [Login-wall text visible]
+2027-01-01T00:00:45Z INFO    verify: [242/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0994735 (4651 ms)
+2027-01-01T00:00:46Z INFO    verify: [243/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0997467 (1549 ms) [Login-wall text visible]
+2027-01-01T00:00:48Z INFO    verify: [244/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0995569 (4675 ms)
+2027-01-01T00:00:49Z INFO    verify: [245/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0997699 (1544 ms) [Login-wall text visible]
+2027-01-01T00:00:50Z INFO    verify: [246/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0998122 (1442 ms) [Login-wall text visible]
+2027-01-01T00:00:53Z INFO    verify: [247/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0998706 (1796 ms) [Login-wall text visible]
+2027-01-01T00:00:55Z INFO    verify: [248/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0998861 (4145 ms)
+2027-01-01T00:00:57Z INFO    verify: [249/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0998923 (5203 ms)
+2027-01-01T00:00:58Z INFO    verify: [250/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0999383 (1464 ms) [Login-wall text visible]
+2027-01-01T00:01:00Z INFO    verify: [251/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0999529 (1449 ms) [Login-wall text visible]
+2027-01-01T00:01:01Z INFO    verify: [252/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0999535 (1531 ms) [Login-wall text visible]
+2027-01-01T00:01:04Z INFO    verify: [253/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1000183 (1623 ms) [Login-wall text visible]
+2027-01-01T00:01:05Z INFO    verify: [254/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0998928 (11442 ms) [Sign-in container visible and no article body]
+2027-01-01T00:01:08Z INFO    verify: [255/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1000420 (4307 ms)
+2027-01-01T00:01:09Z INFO    verify: [256/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1001151 (1420 ms) [Login-wall text visible]
+2027-01-01T00:01:13Z INFO    verify: [257/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1001380 (1450 ms) [Login-wall text visible]
+2027-01-01T00:01:16Z INFO    verify: [258/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1001248 (6115 ms)
+2027-01-01T00:01:17Z INFO    verify: [259/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1002506 (1430 ms) [Login-wall text visible]
+2027-01-01T00:01:17Z INFO    verify: [260/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1000941 (11630 ms) [Sign-in container visible and no article body]
+2027-01-01T00:01:20Z INFO    verify: [261/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1064282 (1637 ms) [Login-wall text visible]
+2027-01-01T00:01:23Z INFO    verify: [262/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1002813 (5004 ms)
+2027-01-01T00:01:25Z INFO    verify: [263/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1064762 (4770 ms)
+2027-01-01T00:01:26Z INFO    verify: [264/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1080162 (4737 ms)
+2027-01-01T00:01:29Z INFO    verify: [265/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1112368 (1781 ms) [Login-wall text visible]
+2027-01-01T00:01:32Z INFO    verify: [266/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1112526 (1642 ms) [Login-wall text visible]
+2027-01-01T00:01:33Z INFO    verify: [267/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1080332 (7185 ms)
+2027-01-01T00:01:34Z INFO    verify: [268/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1112383 (4967 ms)
+2027-01-01T00:01:36Z INFO    verify: [269/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1112530 (1565 ms) [Login-wall text visible]
+2027-01-01T00:01:39Z INFO    verify: [270/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1116195 (1486 ms) [Login-wall text visible]
+2027-01-01T00:01:40Z INFO    verify: [271/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1116153 (4829 ms)
+2027-01-01T00:01:40Z INFO    verify: [272/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1116112 (4965 ms)
+2027-01-01T00:01:44Z INFO    verify: [273/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1117369 (1550 ms) [Login-wall text visible]
+2027-01-01T00:01:45Z INFO    verify: [274/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1117271 (4968 ms)
+2027-01-01T00:01:46Z INFO    verify: [275/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1122424 (4898 ms)
+2027-01-01T00:01:50Z INFO    verify: [276/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1123551 (1645 ms) [Login-wall text visible]
+2027-01-01T00:01:50Z INFO    verify: [277/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1123548 (1697 ms) [Login-wall text visible]
+2027-01-01T00:01:51Z INFO    verify: [278/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1122613 (4966 ms)
+2027-01-01T00:01:54Z INFO    verify: [279/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1123553 (1856 ms) [Login-wall text visible]
+2027-01-01T00:01:55Z INFO    verify: [280/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1123552 (1989 ms) [Login-wall text visible]
+2027-01-01T00:01:55Z INFO    verify: [281/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1123554 (1888 ms) [Login-wall text visible]
+2027-01-01T00:01:58Z INFO    verify: [282/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1123557 (1904 ms) [Login-wall text visible]
+2027-01-01T00:01:59Z INFO    verify: [283/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1123555 (1985 ms) [Login-wall text visible]
+2027-01-01T00:01:59Z INFO    verify: [284/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1123556 (1853 ms) [Login-wall text visible]
+2027-01-01T00:02:02Z INFO    verify: [285/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1123558 (1828 ms) [Login-wall text visible]
+2027-01-01T00:02:06Z INFO    verify: [286/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1123615 (5173 ms)
+2027-01-01T00:02:07Z INFO    verify: [287/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1123710 (1453 ms) [Login-wall text visible]
+2027-01-01T00:02:08Z INFO    verify: [288/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1123625 (6444 ms)
+2027-01-01T00:02:09Z INFO    verify: [289/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1125071 (1454 ms) [Login-wall text visible]
+2027-01-01T00:02:12Z INFO    verify: [290/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1156736 (1766 ms) [Login-wall text visible]
+2027-01-01T00:02:13Z INFO    verify: [291/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1157068 (1781 ms) [Login-wall text visible]
+2027-01-01T00:02:14Z INFO    verify: [292/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1124068 (5393 ms)
+2027-01-01T00:02:17Z INFO    verify: [293/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1157979 (1637 ms) [Login-wall text visible]
+2027-01-01T00:02:19Z INFO    verify: [294/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1160281 (1606 ms) [Login-wall text visible]
+2027-01-01T00:02:20Z INFO    verify: [295/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1166209 (1638 ms) [Login-wall text visible]
+2027-01-01T00:02:22Z INFO    verify: [296/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1169927 (1413 ms) [Login-wall text visible]
+2027-01-01T00:02:23Z INFO    verify: [297/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1157218 (7865 ms)
+2027-01-01T00:02:27Z INFO    verify: [298/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1171443 (1607 ms) [Login-wall text visible]
+2027-01-01T00:02:27Z INFO    verify: [299/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1170323 (4155 ms)
+2027-01-01T00:02:28Z INFO    verify: [300/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1171422 (4199 ms)
+2027-01-01T00:02:32Z INFO    verify: [301/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1182501 (1979 ms) [Login-wall text visible]
+2027-01-01T00:02:34Z INFO    verify: [302/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1182188 (4961 ms)
+2027-01-01T00:02:34Z INFO    verify: [303/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1172387 (4863 ms)
+2027-01-01T00:02:35Z INFO    verify: [304/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1186365 (1386 ms) [Login-wall text visible]
+2027-01-01T00:02:39Z INFO    verify: [305/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1205971 (2132 ms) [Login-wall text visible]
+2027-01-01T00:02:39Z INFO    verify: [306/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1207128 (2102 ms) [Login-wall text visible]
+2027-01-01T00:02:41Z INFO    verify: [307/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1207069 (4448 ms)
+2027-01-01T00:02:42Z INFO    verify: [308/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1208357 (1990 ms) [Login-wall text visible]
+2027-01-01T00:02:43Z INFO    verify: [309/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1213404 (1687 ms) [Login-wall text visible]
+2027-01-01T00:02:44Z INFO    verify: [310/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1213485 (1415 ms) [Login-wall text visible]
+2027-01-01T00:02:47Z INFO    verify: [311/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1213825 (1779 ms) [Login-wall text visible]
+2027-01-01T00:02:49Z INFO    verify: [312/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1214608 (4456 ms)
+2027-01-01T00:02:50Z INFO    verify: [313/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1216223 (1380 ms) [Login-wall text visible]
+2027-01-01T00:02:51Z INFO    verify: [314/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1214621 (4550 ms)
+2027-01-01T00:02:54Z INFO    verify: [315/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1218856 (1856 ms) [Login-wall text visible]
+2027-01-01T00:02:58Z INFO    verify: [316/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1218504 (5110 ms)
+2027-01-01T00:03:01Z INFO    verify: [317/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1220597 (1417 ms) [Login-wall text visible]
+2027-01-01T00:03:02Z INFO    verify: [318/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1220553 (6824 ms)
+2027-01-01T00:03:03Z INFO    verify: [319/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1217775 (11591 ms) [Sign-in container visible and no article body]
+2027-01-01T00:03:06Z INFO    verify: [320/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1225708 (1812 ms) [Login-wall text visible]
+2027-01-01T00:03:06Z INFO    verify: [321/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1224540 (1601 ms) [Login-wall text visible]
+2027-01-01T00:03:08Z INFO    verify: [322/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1223629 (4740 ms)
+2027-01-01T00:03:09Z INFO    verify: [323/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1247113 (1415 ms) [Login-wall text visible]
+2027-01-01T00:03:14Z INFO    verify: [324/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1269878 (4920 ms)
+2027-01-01T00:03:14Z INFO    verify: [325/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1272738 (1606 ms) [Login-wall text visible]
+2027-01-01T00:03:15Z INFO    verify: [326/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1271313 (5053 ms)
+2027-01-01T00:03:19Z INFO    verify: [327/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1273622 (1792 ms) [Login-wall text visible]
+2027-01-01T00:03:19Z INFO    verify: [328/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1277555 (1653 ms) [Login-wall text visible]
+2027-01-01T00:03:21Z INFO    verify: [329/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1275215 (4723 ms)
+2027-01-01T00:03:22Z INFO    verify: [330/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1280740 (1400 ms) [Login-wall text visible]
+2027-01-01T00:03:25Z INFO    verify: [331/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1286265 (1855 ms) [Login-wall text visible]
+2027-01-01T00:03:29Z INFO    verify: [332/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1285337 (5358 ms)
+2027-01-01T00:03:29Z INFO    verify: [333/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1289784 (1407 ms) [Login-wall text visible]
+2027-01-01T00:03:33Z INFO    verify: [334/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1294371 (1694 ms) [Login-wall text visible]
+2027-01-01T00:03:34Z INFO    verify: [335/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1296997 (1565 ms) [Login-wall text visible]
+2027-01-01T00:03:34Z INFO    verify: [336/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1281664 (11616 ms) [Sign-in container visible and no article body]
+2027-01-01T00:03:37Z INFO    verify: [337/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1299127 (1484 ms) [Login-wall text visible]
+2027-01-01T00:03:38Z INFO    verify: [338/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1303398 (1509 ms) [Login-wall text visible]
+2027-01-01T00:03:39Z INFO    verify: [339/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1311037 (1574 ms) [Login-wall text visible]
+2027-01-01T00:03:41Z INFO    verify: [340/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1320986 (1730 ms) [Login-wall text visible]
+2027-01-01T00:03:42Z INFO    verify: [341/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1325208 (1664 ms) [Login-wall text visible]
+2027-01-01T00:03:44Z INFO    verify: [342/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1325173 (4938 ms)
+2027-01-01T00:03:45Z INFO    verify: [343/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1348001 (1543 ms) [Login-wall text visible]
+2027-01-01T00:03:48Z INFO    verify: [344/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1425502 (1596 ms) [Login-wall text visible]
+2027-01-01T00:03:49Z INFO    verify: [345/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1362282 (5225 ms)
+2027-01-01T00:03:51Z INFO    verify: [346/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1430643 (1464 ms) [Login-wall text visible]
+2027-01-01T00:03:53Z INFO    verify: [347/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1425858 (7394 ms)
+2027-01-01T00:03:54Z INFO    verify: [348/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1430840 (1591 ms) [Login-wall text visible]
+2027-01-01T00:03:57Z INFO    verify: [349/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1438042 (1475 ms) [Login-wall text visible]
+2027-01-01T00:03:57Z INFO    verify: [350/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1435392 (5042 ms)
+2027-01-01T00:03:58Z INFO    verify: [351/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1436102 (1464 ms) [Login-wall text visible]
+2027-01-01T00:04:02Z INFO    verify: [352/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1442692 (1992 ms) [Login-wall text visible]
+2027-01-01T00:04:02Z INFO    verify: [353/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1442596 (2028 ms) [Login-wall text visible]
+2027-01-01T00:04:04Z INFO    verify: [354/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1441741 (4926 ms)
+2027-01-01T00:04:06Z INFO    verify: [355/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1443042 (1776 ms) [Login-wall text visible]
+2027-01-01T00:04:06Z INFO    verify: [356/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1443618 (1752 ms) [Login-wall text visible]
+2027-01-01T00:04:07Z INFO    verify: [357/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1444397 (1725 ms) [Login-wall text visible]
+2027-01-01T00:04:10Z INFO    verify: [358/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1499823 (1869 ms) [Login-wall text visible]
+2027-01-01T00:04:11Z INFO    verify: [359/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1444679 (1924 ms) [Login-wall text visible]
+2027-01-01T00:04:11Z INFO    verify: [360/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1497382 (2086 ms) [Login-wall text visible]
+2027-01-01T00:04:13Z INFO    verify: [361/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1502041 (1391 ms) [Login-wall text visible]
+2027-01-01T00:04:15Z INFO    verify: [362/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1505841 (1768 ms) [Login-wall text visible]
+2027-01-01T00:04:18Z INFO    verify: [363/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1506609 (4383 ms)
+2027-01-01T00:04:19Z INFO    verify: [364/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1513425 (1443 ms) [Login-wall text visible]
+2027-01-01T00:04:21Z INFO    verify: [365/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1509053 (4893 ms)
+2027-01-01T00:04:23Z INFO    verify: [366/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1514113 (1588 ms) [Login-wall text visible]
+2027-01-01T00:04:25Z INFO    verify: [367/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1516963 (1393 ms) [Login-wall text visible]
+2027-01-01T00:04:26Z INFO    verify: [368/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1513725 (4894 ms)
+2027-01-01T00:04:29Z INFO    verify: [369/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1519343 (1527 ms) [Login-wall text visible]
+2027-01-01T00:04:31Z INFO    verify: [370/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1518213 (5422 ms)
+2027-01-01T00:04:32Z INFO    verify: [371/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1533376 (1572 ms) [Login-wall text visible]
+2027-01-01T00:04:34Z INFO    verify: [372/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1532614 (5308 ms)
+2027-01-01T00:04:40Z INFO    verify: [373/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1537376 (6799 ms)
+2027-01-01T00:04:40Z INFO    verify: [374/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1540556 (4940 ms)
+2027-01-01T00:04:40Z INFO    verify: [375/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1541716 (4579 ms)
+2027-01-01T00:04:44Z INFO    verify: [376/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1552863 (1807 ms) [Login-wall text visible]
+2027-01-01T00:04:47Z INFO    verify: [377/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1546609 (4574 ms)
+2027-01-01T00:04:47Z INFO    verify: [378/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1556079 (1375 ms) [Login-wall text visible]
+2027-01-01T00:04:47Z INFO    verify: [379/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1555851 (5101 ms)
+2027-01-01T00:04:50Z INFO    verify: [380/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1559449 (1702 ms) [Login-wall text visible]
+2027-01-01T00:04:50Z INFO    verify: [381/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1560205 (1728 ms) [Login-wall text visible]
+2027-01-01T00:04:51Z INFO    verify: [382/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1559617 (1449 ms) [Login-wall text visible]
+2027-01-01T00:04:54Z INFO    verify: [383/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1561167 (1675 ms) [Login-wall text visible]
+2027-01-01T00:04:57Z INFO    verify: [384/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1564347 (4696 ms)
+2027-01-01T00:04:57Z INFO    verify: [385/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1565025 (1451 ms) [Login-wall text visible]
+2027-01-01T00:04:57Z INFO    verify: [386/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1560809 (4477 ms)
+2027-01-01T00:05:01Z INFO    verify: [387/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1577738 (1551 ms) [Login-wall text visible]
+2027-01-01T00:05:02Z INFO    verify: [388/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1571345 (1685 ms) [Login-wall text visible]
+2027-01-01T00:05:05Z INFO    verify: [389/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1579500 (4590 ms)
+2027-01-01T00:05:07Z INFO    verify: [390/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1580241 (4361 ms)
+2027-01-01T00:05:09Z INFO    verify: [391/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1580250 (4794 ms)
+2027-01-01T00:05:10Z INFO    verify: [392/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1580745 (4378 ms)
+2027-01-01T00:05:12Z INFO    verify: [393/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1584331 (1386 ms) [Login-wall text visible]
+2027-01-01T00:05:13Z INFO    verify: [394/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1581074 (4197 ms)
+2027-01-01T00:05:15Z INFO    verify: [395/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1584480 (1543 ms) [Login-wall text visible]
+2027-01-01T00:05:16Z INFO    verify: [396/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1584490 (1505 ms) [Login-wall text visible]
+2027-01-01T00:05:17Z INFO    verify: [397/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1584492 (1527 ms) [Login-wall text visible]
+2027-01-01T00:05:19Z INFO    verify: [398/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1584544 (1784 ms) [Login-wall text visible]
+2027-01-01T00:05:19Z INFO    verify: [399/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1584548 (1898 ms) [Login-wall text visible]
+2027-01-01T00:05:23Z INFO    verify: [400/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1585065 (1514 ms) [Login-wall text visible]
+2027-01-01T00:05:24Z INFO    verify: [401/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1585068 (1637 ms) [Login-wall text visible]
+2027-01-01T00:05:27Z INFO    verify: [402/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1585263 (1724 ms) [Login-wall text visible]
+2027-01-01T00:05:27Z INFO    verify: [403/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1584650 (7402 ms)
+2027-01-01T00:05:27Z INFO    verify: [404/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1585753 (1626 ms) [Login-wall text visible]
+2027-01-01T00:05:30Z INFO    verify: [405/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1585863 (1458 ms) [Login-wall text visible]
+2027-01-01T00:05:32Z INFO    verify: [406/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1585976 (1724 ms) [Login-wall text visible]
+2027-01-01T00:05:33Z INFO    verify: [407/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1586849 (1557 ms) [Login-wall text visible]
+2027-01-01T00:05:35Z INFO    verify: [408/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1586538 (4805 ms)
+2027-01-01T00:05:39Z INFO    verify: [409/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1587276 (4685 ms)
+2027-01-01T00:05:40Z INFO    verify: [410/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1587611 (4082 ms)
+2027-01-01T00:05:41Z INFO    verify: [411/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1587754 (5076 ms)
+2027-01-01T00:05:45Z INFO    verify: [412/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1587770 (1651 ms) [Login-wall text visible]
+2027-01-01T00:05:47Z INFO    verify: [413/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1587756 (6901 ms)
+2027-01-01T00:05:48Z INFO    verify: [414/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1587758 (5160 ms)
+2027-01-01T00:05:51Z INFO    verify: [415/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1630132 (1678 ms) [Login-wall text visible]
+2027-01-01T00:05:52Z INFO    verify: [416/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1587777 (4393 ms)
+2027-01-01T00:05:54Z INFO    verify: [417/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1588661 (4350 ms)
+2027-01-01T00:05:57Z INFO    verify: [418/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1633901 (1820 ms) [Login-wall text visible]
+2027-01-01T00:05:57Z INFO    verify: [419/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1634697 (1817 ms) [Login-wall text visible]
+2027-01-01T00:06:00Z INFO    verify: [420/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1635146 (1577 ms) [Login-wall text visible]
+2027-01-01T00:06:01Z INFO    verify: [421/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1632624 (7400 ms)
+2027-01-01T00:06:04Z INFO    verify: [422/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1635160 (4846 ms)
+2027-01-01T00:06:04Z INFO    verify: [423/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1637474 (1601 ms) [Login-wall text visible]
+2027-01-01T00:06:08Z INFO    verify: [424/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1637452 (5017 ms)
+2027-01-01T00:06:08Z INFO    verify: [425/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1638468 (1773 ms) [Login-wall text visible]
+2027-01-01T00:06:10Z INFO    verify: [426/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1637658 (4128 ms)
+2027-01-01T00:06:13Z INFO    verify: [427/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1638995 (1438 ms) [Login-wall text visible]
+2027-01-01T00:06:14Z INFO    verify: [428/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1638668 (4455 ms)
+2027-01-01T00:06:15Z INFO    verify: [429/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1638685 (4940 ms)
+2027-01-01T00:06:18Z INFO    verify: [430/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1639289 (1585 ms) [Login-wall text visible]
+2027-01-01T00:06:18Z INFO    verify: [431/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1640759 (1556 ms) [Login-wall text visible]
+2027-01-01T00:06:19Z INFO    verify: [432/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1639123 (4412 ms)
+2027-01-01T00:06:23Z INFO    verify: [433/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1641524 (1815 ms) [Login-wall text visible]
+2027-01-01T00:06:23Z INFO    verify: [434/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1641558 (1806 ms) [Login-wall text visible]
+2027-01-01T00:06:25Z INFO    verify: [435/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1641546 (4869 ms)
+2027-01-01T00:06:26Z INFO    verify: [436/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1642037 (1579 ms) [Login-wall text visible]
+2027-01-01T00:06:30Z INFO    verify: [437/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1642413 (1856 ms) [Login-wall text visible]
+2027-01-01T00:06:30Z INFO    verify: [438/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1642485 (1595 ms) [Login-wall text visible]
+2027-01-01T00:06:31Z INFO    verify: [439/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1641602 (6951 ms)
+2027-01-01T00:06:35Z INFO    verify: [440/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1642676 (1483 ms) [Login-wall text visible]
+2027-01-01T00:06:35Z INFO    verify: [441/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1644265 (1419 ms) [Login-wall text visible]
+2027-01-01T00:06:36Z INFO    verify: [442/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1642669 (4060 ms)
+2027-01-01T00:06:38Z INFO    verify: [443/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1644268 (1441 ms) [Login-wall text visible]
+2027-01-01T00:06:39Z INFO    verify: [444/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1644412 (1474 ms) [Login-wall text visible]
+2027-01-01T00:06:43Z INFO    verify: [445/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1645940 (1430 ms) [Login-wall text visible]
+2027-01-01T00:06:43Z INFO    verify: [446/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1644950 (4563 ms)
+2027-01-01T00:06:44Z INFO    verify: [447/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1645211 (4960 ms)
+2027-01-01T00:06:47Z INFO    verify: [448/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1646304 (1974 ms) [Login-wall text visible]
+2027-01-01T00:06:49Z INFO    verify: [449/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1647736 (5169 ms)
+2027-01-01T00:06:51Z INFO    verify: [450/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1648003 (5351 ms)
+2027-01-01T00:06:54Z INFO    verify: [451/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1648039 (4543 ms)
+2027-01-01T00:06:54Z INFO    verify: [452/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1648419 (1577 ms) [Login-wall text visible]
+2027-01-01T00:06:56Z INFO    verify: [453/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1648198 (5524 ms)
+2027-01-01T00:06:57Z INFO    verify: [454/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1648690 (1422 ms) [Login-wall text visible]
+2027-01-01T00:07:01Z INFO    verify: [455/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1648891 (4690 ms)
+2027-01-01T00:07:02Z INFO    verify: [456/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1649116 (4360 ms)
+2027-01-01T00:07:04Z INFO    verify: [457/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1649415 (4178 ms)
+2027-01-01T00:07:05Z INFO    verify: [458/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1649420 (1691 ms) [Login-wall text visible]
+2027-01-01T00:07:05Z INFO    verify: [459/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1649495 (1610 ms) [Login-wall text visible]
+2027-01-01T00:07:08Z INFO    verify: [460/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1650625 (2248 ms) [Login-wall text visible]
+2027-01-01T00:07:09Z INFO    verify: [461/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1651502 (1604 ms) [Login-wall text visible]
+2027-01-01T00:07:11Z INFO    verify: [462/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1651495 (5116 ms)
+2027-01-01T00:07:14Z INFO    verify: [463/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1695110 (4068 ms)
+2027-01-01T00:07:16Z INFO    verify: [464/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1695167 (4744 ms)
+2027-01-01T00:07:18Z INFO    verify: [465/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1695540 (4589 ms)
+2027-01-01T00:07:19Z INFO    verify: [466/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1699552 (1550 ms) [Login-wall text visible]
+2027-01-01T00:07:21Z INFO    verify: [467/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1698521 (4777 ms)
+2027-01-01T00:07:22Z INFO    verify: [468/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1700387 (1415 ms) [Login-wall text visible]
+2027-01-01T00:07:26Z INFO    verify: [469/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1700730 (4920 ms)
+2027-01-01T00:07:29Z INFO    verify: [470/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1702434 (4942 ms)
+2027-01-01T00:07:30Z INFO    verify: [471/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1702083 (7001 ms)
+2027-01-01T00:07:33Z INFO    verify: [472/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1702599 (4337 ms)
+2027-01-01T00:07:34Z INFO    verify: [473/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1703270 (1536 ms) [Login-wall text visible]
+2027-01-01T00:07:36Z INFO    verify: [474/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1702770 (4682 ms)
+2027-01-01T00:07:38Z INFO    verify: [475/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1704481 (1436 ms) [Login-wall text visible]
+2027-01-01T00:07:40Z INFO    verify: [476/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1704368 (4768 ms)
+2027-01-01T00:07:43Z INFO    verify: [477/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1705399 (1624 ms) [Login-wall text visible]
+2027-01-01T00:07:43Z INFO    verify: [478/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1704526 (4171 ms)
+2027-01-01T00:07:45Z INFO    verify: [479/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1704731 (5197 ms)
+2027-01-01T00:07:45Z INFO    verify: [480/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1705845 (1496 ms) [Login-wall text visible]
+2027-01-01T00:07:48Z INFO    verify: [481/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1706151 (1599 ms) [Login-wall text visible]
+2027-01-01T00:07:51Z INFO    verify: [482/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1705862 (4607 ms)
+2027-01-01T00:07:52Z INFO    verify: [483/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1706641 (1474 ms) [Login-wall text visible]
+2027-01-01T00:07:53Z INFO    verify: [484/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1706310 (4634 ms)
+2027-01-01T00:07:58Z INFO    verify: [485/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1709597 (4959 ms)
+2027-01-01T00:07:58Z INFO    verify: [486/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1710178 (4194 ms)
+2027-01-01T00:08:00Z INFO    verify: [487/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1710255 (4880 ms)
+2027-01-01T00:08:02Z INFO    verify: [488/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1719433 (1602 ms) [Login-wall text visible]
+2027-01-01T00:08:04Z INFO    verify: [489/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1710906 (4426 ms)
+2027-01-01T00:08:04Z INFO    verify: [490/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1733450 (1412 ms) [Login-wall text visible]
+2027-01-01T00:08:06Z INFO    verify: [491/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1745551 (1474 ms) [Login-wall text visible]
+2027-01-01T00:08:07Z INFO    verify: [492/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1748938 (1642 ms) [Login-wall text visible]
+2027-01-01T00:08:08Z INFO    verify: [493/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1759363 (1650 ms) [Login-wall text visible]
+2027-01-01T00:08:12Z INFO    verify: [494/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1772519 (1686 ms) [Login-wall text visible]
+2027-01-01T00:08:13Z INFO    verify: [495/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1760362 (5073 ms)
+2027-01-01T00:08:15Z INFO    verify: [496/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1770913 (4770 ms)
+2027-01-01T00:08:15Z INFO    verify: [497/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1778603 (1558 ms) [Login-wall text visible]
+2027-01-01T00:08:17Z INFO    verify: [498/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1778607 (1494 ms) [Login-wall text visible]
+2027-01-01T00:08:21Z INFO    verify: [499/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1794252 (1574 ms) [Login-wall text visible]
+2027-01-01T00:08:21Z INFO    verify: [500/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1781212 (4606 ms)
+2027-01-01T00:08:22Z INFO    verify: [501/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1787528 (4820 ms)
+2027-01-01T00:08:25Z INFO    verify: [502/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1806035 (1546 ms) [Login-wall text visible]
+2027-01-01T00:08:28Z INFO    verify: [503/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1808487 (1502 ms) [Login-wall text visible]
+2027-01-01T00:08:28Z INFO    verify: [504/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1808151 (4782 ms)
+2027-01-01T00:08:30Z INFO    verify: [505/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1808191 (4516 ms)
+2027-01-01T00:08:33Z INFO    verify: [506/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1808613 (1622 ms) [Login-wall text visible]
+2027-01-01T00:08:34Z INFO    verify: [507/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1909534 (1411 ms) [Login-wall text visible]
+2027-01-01T00:08:36Z INFO    verify: [508/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1899584 (4947 ms)
+2027-01-01T00:08:37Z INFO    verify: [509/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1982254 (1631 ms) [Login-wall text visible]
+2027-01-01T00:08:39Z INFO    verify: [510/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1983751 (1445 ms) [Login-wall text visible]
+2027-01-01T00:08:40Z INFO    verify: [511/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1962280 (4349 ms)
+2027-01-01T00:08:44Z INFO    verify: [512/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2001668 (4650 ms)
+2027-01-01T00:08:44Z INFO    verify: [513/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2025171 (1619 ms) [Login-wall text visible]
+2027-01-01T00:08:47Z INFO    verify: [514/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2017926 (5045 ms)
+2027-01-01T00:08:47Z INFO    verify: [515/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2027162 (1674 ms) [Login-wall text visible]
+2027-01-01T00:08:50Z INFO    verify: [516/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2030392 (4408 ms)
+2027-01-01T00:08:51Z INFO    verify: [517/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2038552 (1715 ms) [Login-wall text visible]
+2027-01-01T00:08:54Z INFO    verify: [518/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2045445 (1730 ms) [Login-wall text visible]
+2027-01-01T00:08:54Z INFO    verify: [519/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2035643 (4913 ms)
+2027-01-01T00:08:54Z INFO    verify: [520/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2046494 (1930 ms) [Login-wall text visible]
+2027-01-01T00:08:57Z INFO    verify: [521/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2057452 (1659 ms) [Login-wall text visible]
+2027-01-01T00:08:57Z INFO    verify: [522/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2054513 (1663 ms) [Login-wall text visible]
+2027-01-01T00:09:01Z INFO    verify: [523/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2069935 (1816 ms) [Login-wall text visible]
+2027-01-01T00:09:01Z INFO    verify: [524/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2058755 (4617 ms)
+2027-01-01T00:09:04Z INFO    verify: [525/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2069778 (4941 ms)
+2027-01-01T00:09:05Z INFO    verify: [526/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2076278 (1580 ms) [Login-wall text visible]
+2027-01-01T00:09:06Z INFO    verify: [527/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2078019 (1669 ms) [Login-wall text visible]
+2027-01-01T00:09:09Z INFO    verify: [528/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2105452 (1664 ms) [Login-wall text visible]
+2027-01-01T00:09:10Z INFO    verify: [529/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2105461 (1399 ms) [Login-wall text visible]
+2027-01-01T00:09:10Z INFO    verify: [530/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2096769 (4184 ms)
+2027-01-01T00:09:14Z INFO    verify: [531/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2113973 (4589 ms)
+2027-01-01T00:09:16Z INFO    verify: [532/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2117238 (4561 ms)
+2027-01-01T00:09:18Z INFO    verify: [533/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2142495 (1394 ms) [Login-wall text visible]
+2027-01-01T00:09:20Z INFO    verify: [534/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2122007 (6904 ms)
+2027-01-01T00:09:21Z INFO    verify: [535/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2150362 (1452 ms) [Login-wall text visible]
+2027-01-01T00:09:22Z INFO    verify: [536/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2146133 (4063 ms)
+2027-01-01T00:09:26Z INFO    verify: [537/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2151384 (4095 ms)
+2027-01-01T00:09:26Z INFO    verify: [538/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2156327 (4281 ms)
+2027-01-01T00:09:29Z INFO    verify: [539/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2166364 (4139 ms)
+2027-01-01T00:09:32Z INFO    verify: [540/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2173533 (4859 ms)
+2027-01-01T00:09:34Z INFO    verify: [541/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2184443 (4556 ms)
+2027-01-01T00:09:35Z INFO    verify: [542/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2184482 (4146 ms)
+2027-01-01T00:09:36Z INFO    verify: [543/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2197697 (1431 ms) [Login-wall text visible]
+2027-01-01T00:09:41Z INFO    verify: [544/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2198094 (4983 ms)
+2027-01-01T00:09:41Z INFO    verify: [545/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2197962 (4933 ms)
+2027-01-01T00:09:45Z INFO    verify: [546/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2213095 (1673 ms) [Login-wall text visible]
+2027-01-01T00:09:45Z INFO    verify: [547/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2210811 (1762 ms) [Login-wall text visible]
+2027-01-01T00:09:46Z INFO    verify: [548/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2202765 (6968 ms)
+2027-01-01T00:09:50Z INFO    verify: [549/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2222333 (1779 ms) [Login-wall text visible]
+2027-01-01T00:09:52Z INFO    verify: [550/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2216547 (5690 ms)
+2027-01-01T00:09:52Z INFO    verify: [551/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2221157 (5527 ms)
+2027-01-01T00:09:54Z INFO    verify: [552/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2226163 (2062 ms) [Login-wall text visible]
+2027-01-01T00:09:55Z INFO    verify: [553/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2229665 (1555 ms) [Login-wall text visible]
+2027-01-01T00:09:58Z INFO    verify: [554/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2249776 (1740 ms) [Login-wall text visible]
+2027-01-01T00:09:58Z INFO    verify: [555/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2262737 (1796 ms) [Login-wall text visible]
+2027-01-01T00:09:58Z INFO    verify: [556/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2265927 (1732 ms) [Login-wall text visible]
+2027-01-01T00:10:03Z INFO    verify: [557/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2276348 (1756 ms) [Login-wall text visible]
+2027-01-01T00:10:03Z INFO    verify: [558/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2287605 (1829 ms) [Login-wall text visible]
+2027-01-01T00:10:05Z INFO    verify: [559/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2299454 (1387 ms) [Login-wall text visible]
+2027-01-01T00:10:06Z INFO    verify: [560/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2271238 (5676 ms)
+2027-01-01T00:10:11Z INFO    verify: [561/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2316618 (5058 ms)
+2027-01-01T00:10:13Z INFO    verify: [562/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2326271 (4638 ms)
+2027-01-01T00:10:13Z INFO    verify: [563/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2325108 (7272 ms)
+2027-01-01T00:10:16Z INFO    verify: [564/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2328246 (1615 ms) [Login-wall text visible]
+2027-01-01T00:10:17Z INFO    verify: [565/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2332774 (1808 ms) [Login-wall text visible]
+2027-01-01T00:10:17Z INFO    verify: [566/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2330598 (1843 ms) [Login-wall text visible]
+2027-01-01T00:10:20Z INFO    verify: [567/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2337016 (1662 ms) [Login-wall text visible]
+2027-01-01T00:10:21Z INFO    verify: [568/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2419769 (1718 ms) [Login-wall text visible]
+2027-01-01T00:10:23Z INFO    verify: [569/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2499223 (1552 ms) [Login-wall text visible]
+2027-01-01T00:10:23Z INFO    verify: [570/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2470998 (4306 ms)
+2027-01-01T00:10:25Z INFO    verify: [571/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2499232 (1412 ms) [Login-wall text visible]
+2027-01-01T00:10:26Z INFO    verify: [572/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2547071 (1598 ms) [Login-wall text visible]
+2027-01-01T00:10:27Z INFO    verify: [573/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2546935 (1593 ms) [Login-wall text visible]
+2027-01-01T00:10:30Z INFO    verify: [574/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2556891 (1821 ms) [Login-wall text visible]
+2027-01-01T00:10:31Z INFO    verify: [575/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2557324 (1901 ms) [Login-wall text visible]
+2027-01-01T00:10:33Z INFO    verify: [576/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2556844 (6323 ms)
+2027-01-01T00:10:35Z INFO    verify: [577/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2588894 (1644 ms) [Login-wall text visible]
+2027-01-01T00:10:35Z INFO    verify: [578/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2593527 (1817 ms) [Login-wall text visible]
+2027-01-01T00:10:36Z INFO    verify: [579/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2596322 (1508 ms) [Login-wall text visible]
+2027-01-01T00:10:38Z INFO    verify: [580/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2601541 (1460 ms) [Login-wall text visible]
+2027-01-01T00:10:40Z INFO    verify: [581/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2630167 (1843 ms) [Login-wall text visible]
+2027-01-01T00:10:41Z INFO    verify: [582/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2663434 (1486 ms) [Login-wall text visible]
+2027-01-01T00:10:43Z INFO    verify: [583/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2613344 (4770 ms)
+2027-01-01T00:10:43Z INFO    verify: [584/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2666298 (1414 ms) [Login-wall text visible]
+2027-01-01T00:10:45Z INFO    verify: [585/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2670540 (1506 ms) [Login-wall text visible]
+2027-01-01T00:10:47Z INFO    verify: [586/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2674041 (1733 ms) [Login-wall text visible]
+2027-01-01T00:10:47Z INFO    verify: [587/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2677048 (1599 ms) [Login-wall text visible]
+2027-01-01T00:10:48Z INFO    verify: [588/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2704710 (1582 ms) [Login-wall text visible]
+2027-01-01T00:10:51Z INFO    verify: [589/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2726382 (1692 ms) [Login-wall text visible]
+2027-01-01T00:10:51Z INFO    verify: [590/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2718122 (1641 ms) [Login-wall text visible]
+2027-01-01T00:10:52Z INFO    verify: [591/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2735151 (1445 ms) [Login-wall text visible]
+2027-01-01T00:10:54Z INFO    verify: [592/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2757698 (1622 ms) [Login-wall text visible]
+2027-01-01T00:10:56Z INFO    verify: [593/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2739995 (4234 ms)
+2027-01-01T00:10:57Z INFO    verify: [594/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2775777 (1523 ms) [Login-wall text visible]
+2027-01-01T00:10:58Z INFO    verify: [595/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2769842 (4950 ms)
+2027-01-01T00:11:00Z INFO    verify: [596/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2779014 (1465 ms) [Login-wall text visible]
+2027-01-01T00:11:01Z INFO    verify: [597/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2793170 (1635 ms) [Login-wall text visible]
+2027-01-01T00:11:04Z INFO    verify: [598/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2804715 (1438 ms) [Login-wall text visible]
+2027-01-01T00:11:05Z INFO    verify: [599/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2795226 (4722 ms)
+2027-01-01T00:11:06Z INFO    verify: [600/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2809388 (1409 ms) [Login-wall text visible]
+2027-01-01T00:11:09Z INFO    verify: [601/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2817579 (1548 ms) [Login-wall text visible]
+2027-01-01T00:11:10Z INFO    verify: [602/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2822316 (1513 ms) [Login-wall text visible]
+2027-01-01T00:11:12Z INFO    verify: [603/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2817991 (4489 ms)
+2027-01-01T00:11:12Z INFO    verify: [604/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2828502 (1440 ms) [Login-wall text visible]
+2027-01-01T00:11:13Z INFO    verify: [605/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2830577 (1533 ms) [Login-wall text visible]
+2027-01-01T00:11:14Z INFO    verify: [606/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2898105 (1416 ms) [Login-wall text visible]
+2027-01-01T00:11:16Z INFO    verify: [607/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2901071 (1697 ms) [Login-wall text visible]
+2027-01-01T00:11:19Z INFO    verify: [608/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2931703 (1794 ms) [Login-wall text visible]
+2027-01-01T00:11:20Z INFO    verify: [609/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2917911 (4891 ms)
+2027-01-01T00:11:22Z INFO    verify: [610/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2934327 (4905 ms)
+2027-01-01T00:11:23Z INFO    verify: [611/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2935998 (1600 ms) [Login-wall text visible]
+2027-01-01T00:11:24Z INFO    verify: [612/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2944435 (1560 ms) [Login-wall text visible]
+2027-01-01T00:11:27Z INFO    verify: [613/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2944968 (1724 ms) [Login-wall text visible]
+2027-01-01T00:11:28Z INFO    verify: [614/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2952564 (1929 ms) [Login-wall text visible]
+2027-01-01T00:11:28Z INFO    verify: [615/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2974856 (1742 ms) [Login-wall text visible]
+2027-01-01T00:11:32Z INFO    verify: [616/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2986990 (1822 ms) [Login-wall text visible]
+2027-01-01T00:11:32Z INFO    verify: [617/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2977679 (1656 ms) [Login-wall text visible]
+2027-01-01T00:11:34Z INFO    verify: [618/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB2977963 (4880 ms)
+2027-01-01T00:11:36Z INFO    verify: [619/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3013302 (1666 ms) [Login-wall text visible]
+2027-01-01T00:11:36Z INFO    verify: [620/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3007048 (1797 ms) [Login-wall text visible]
+2027-01-01T00:11:37Z INFO    verify: [621/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3013746 (1631 ms) [Login-wall text visible]
+2027-01-01T00:11:39Z INFO    verify: [622/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3025173 (1572 ms) [Login-wall text visible]
+2027-01-01T00:11:41Z INFO    verify: [623/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3025707 (1587 ms) [Login-wall text visible]
+2027-01-01T00:11:42Z INFO    verify: [624/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3030674 (1515 ms) [Login-wall text visible]
+2027-01-01T00:11:42Z INFO    verify: [625/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3023612 (4593 ms)
+2027-01-01T00:11:45Z INFO    verify: [626/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3049135 (1720 ms) [Login-wall text visible]
+2027-01-01T00:11:46Z INFO    verify: [627/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3047950 (1712 ms) [Login-wall text visible]
+2027-01-01T00:11:48Z INFO    verify: [628/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3042061 (5313 ms)
+2027-01-01T00:11:52Z INFO    verify: [629/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3054410 (4598 ms)
+2027-01-01T00:11:53Z INFO    verify: [630/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3059862 (4858 ms)
+2027-01-01T00:11:54Z INFO    verify: [631/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3061335 (4163 ms)
+2027-01-01T00:11:58Z INFO    verify: [632/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3066214 (1638 ms) [Login-wall text visible]
+2027-01-01T00:11:59Z INFO    verify: [633/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3063550 (4765 ms)
+2027-01-01T00:12:00Z INFO    verify: [634/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3069148 (4394 ms)
+2027-01-01T00:12:02Z INFO    verify: [635/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3074844 (1731 ms) [Login-wall text visible]
+2027-01-01T00:12:03Z INFO    verify: [636/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3074871 (1850 ms) [Login-wall text visible]
+2027-01-01T00:12:04Z INFO    verify: [637/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3074877 (1428 ms) [Login-wall text visible]
+2027-01-01T00:12:06Z INFO    verify: [638/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3074914 (1844 ms) [Login-wall text visible]
+2027-01-01T00:12:07Z INFO    verify: [639/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3074918 (1911 ms) [Login-wall text visible]
+2027-01-01T00:12:07Z INFO    verify: [640/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3074885 (1951 ms) [Login-wall text visible]
+2027-01-01T00:12:10Z INFO    verify: [641/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3097669 (2058 ms) [Login-wall text visible]
+2027-01-01T00:12:10Z INFO    verify: [642/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3115215 (1991 ms) [Login-wall text visible]
+2027-01-01T00:12:10Z INFO    verify: [643/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3134148 (2013 ms) [Login-wall text visible]
+2027-01-01T00:12:14Z INFO    verify: [644/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3138403 (2086 ms) [Login-wall text visible]
+2027-01-01T00:12:14Z INFO    verify: [645/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3137341 (2277 ms) [Login-wall text visible]
+2027-01-01T00:12:14Z INFO    verify: [646/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3135555 (2106 ms) [Login-wall text visible]
+2027-01-01T00:12:18Z INFO    verify: [647/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3142985 (1734 ms) [Login-wall text visible]
+2027-01-01T00:12:20Z INFO    verify: [648/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3141167 (4895 ms)
+2027-01-01T00:12:21Z INFO    verify: [649/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3141964 (4434 ms)
+2027-01-01T00:12:23Z INFO    verify: [650/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3144255 (1527 ms) [Login-wall text visible]
+2027-01-01T00:12:26Z INFO    verify: [651/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3144347 (1814 ms) [Login-wall text visible]
+2027-01-01T00:12:27Z INFO    verify: [652/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3143433 (6314 ms)
+2027-01-01T00:12:30Z INFO    verify: [653/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3144679 (1678 ms) [Login-wall text visible]
+2027-01-01T00:12:32Z INFO    verify: [654/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3144350 (7238 ms)
+2027-01-01T00:12:35Z INFO    verify: [655/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3144887 (4814 ms)
+2027-01-01T00:12:38Z INFO    verify: [656/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3145280 (4899 ms)
+2027-01-01T00:12:38Z INFO    verify: [657/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3146763 (4964 ms)
+2027-01-01T00:12:38Z INFO    verify: [658/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3147691 (1481 ms) [Login-wall text visible]
+2027-01-01T00:12:41Z INFO    verify: [659/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3147725 (1882 ms) [Login-wall text visible]
+2027-01-01T00:12:42Z INFO    verify: [660/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3147723 (1905 ms) [Login-wall text visible]
+2027-01-01T00:12:45Z INFO    verify: [661/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3149735 (5196 ms)
+2027-01-01T00:12:46Z INFO    verify: [662/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3150663 (1705 ms) [Login-wall text visible]
+2027-01-01T00:12:49Z INFO    verify: [663/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3150013 (4986 ms)
+2027-01-01T00:12:50Z INFO    verify: [664/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3152921 (1631 ms) [Login-wall text visible]
+2027-01-01T00:12:50Z INFO    verify: [665/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3153395 (1841 ms) [Login-wall text visible]
+2027-01-01T00:12:52Z INFO    verify: [666/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3153802 (1366 ms) [Login-wall text visible]
+2027-01-01T00:12:53Z INFO    verify: [667/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3156282 (1557 ms) [Login-wall text visible]
+2027-01-01T00:12:54Z INFO    verify: [668/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3154282 (1739 ms) [Login-wall text visible]
+2027-01-01T00:12:55Z INFO    verify: [669/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3157064 (1564 ms) [Login-wall text visible]
+2027-01-01T00:12:57Z INFO    verify: [670/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3157117 (1405 ms) [Login-wall text visible]
+2027-01-01T00:12:58Z INFO    verify: [671/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3160245 (1552 ms) [Login-wall text visible]
+2027-01-01T00:12:59Z INFO    verify: [672/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3159779 (1550 ms) [Login-wall text visible]
+2027-01-01T00:13:01Z INFO    verify: [673/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3220405 (1417 ms) [Login-wall text visible]
+2027-01-01T00:13:03Z INFO    verify: [674/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3220580 (1712 ms) [Login-wall text visible]
+2027-01-01T00:13:04Z INFO    verify: [675/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3222881 (1709 ms) [Login-wall text visible]
+2027-01-01T00:13:07Z INFO    verify: [676/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3225175 (1596 ms) [Login-wall text visible]
+2027-01-01T00:13:08Z INFO    verify: [677/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3225031 (4947 ms)
+2027-01-01T00:13:10Z INFO    verify: [678/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3225174 (4342 ms)
+2027-01-01T00:13:10Z INFO    verify: [679/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3225968 (1408 ms) [Login-wall text visible]
+2027-01-01T00:13:13Z INFO    verify: [680/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3228372 (2023 ms) [Login-wall text visible]
+2027-01-01T00:13:13Z INFO    verify: [681/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3233434 (1726 ms) [Login-wall text visible]
+2027-01-01T00:13:14Z INFO    verify: [682/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3233407 (1486 ms) [Login-wall text visible]
+2027-01-01T00:13:16Z INFO    verify: [683/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3233489 (1450 ms) [Login-wall text visible]
+2027-01-01T00:13:19Z INFO    verify: [684/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3234716 (1548 ms) [Login-wall text visible]
+2027-01-01T00:13:19Z INFO    verify: [685/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3234519 (4369 ms)
+2027-01-01T00:13:20Z INFO    verify: [686/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3234986 (1534 ms) [Login-wall text visible]
+2027-01-01T00:13:24Z INFO    verify: [687/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3235732 (1792 ms) [Login-wall text visible]
+2027-01-01T00:13:24Z INFO    verify: [688/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3235225 (1759 ms) [Login-wall text visible]
+2027-01-01T00:13:25Z INFO    verify: [689/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3235156 (4296 ms)
+2027-01-01T00:13:28Z INFO    verify: [690/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3237605 (1762 ms) [Login-wall text visible]
+2027-01-01T00:13:29Z INFO    verify: [691/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3237184 (2037 ms) [Login-wall text visible]
+2027-01-01T00:13:31Z INFO    verify: [692/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3237607 (1450 ms) [Login-wall text visible]
+2027-01-01T00:13:32Z INFO    verify: [693/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3237162 (4936 ms)
+2027-01-01T00:13:33Z INFO    verify: [694/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3237893 (1414 ms) [Login-wall text visible]
+2027-01-01T00:13:34Z INFO    verify: [695/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3238567 (1388 ms) [Login-wall text visible]
+2027-01-01T00:13:35Z INFO    verify: [696/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3237909 (1425 ms) [Login-wall text visible]
+2027-01-01T00:13:36Z INFO    verify: [697/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3238570 (1565 ms) [Login-wall text visible]
+2027-01-01T00:13:37Z INFO    verify: [698/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3238571 (1544 ms) [Login-wall text visible]
+2027-01-01T00:13:38Z INFO    verify: [699/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3240031 (1655 ms) [Login-wall text visible]
+2027-01-01T00:13:40Z INFO    verify: [700/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3240033 (1420 ms) [Login-wall text visible]
+2027-01-01T00:13:42Z INFO    verify: [701/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3240670 (1718 ms) [Login-wall text visible]
+2027-01-01T00:13:42Z INFO    verify: [702/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3240034 (1577 ms) [Login-wall text visible]
+2027-01-01T00:13:44Z INFO    verify: [703/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241271 (1549 ms) [Login-wall text visible]
+2027-01-01T00:13:45Z INFO    verify: [704/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241324 (1730 ms) [Login-wall text visible]
+2027-01-01T00:13:45Z INFO    verify: [705/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241350 (1759 ms) [Login-wall text visible]
+2027-01-01T00:13:49Z INFO    verify: [706/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241719 (2134 ms) [Login-wall text visible]
+2027-01-01T00:13:49Z INFO    verify: [707/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241721 (2143 ms) [Login-wall text visible]
+2027-01-01T00:13:51Z INFO    verify: [708/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241426 (4791 ms)
+2027-01-01T00:13:52Z INFO    verify: [709/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241736 (1484 ms) [Login-wall text visible]
+2027-01-01T00:13:53Z INFO    verify: [710/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241725 (1469 ms) [Login-wall text visible]
+2027-01-01T00:13:55Z INFO    verify: [711/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3242980 (1424 ms) [Login-wall text visible]
+2027-01-01T00:13:56Z INFO    verify: [712/716] Inaccessible https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KBB0010402 (1540 ms) [Login-wall text visible]
+2027-01-01T00:14:00Z INFO    verify: [713/716] Accessible   https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KBB0010487 (4801 ms)
+2027-01-01T00:14:06Z INFO    verify: [714/716] Accessible   https://support.servicenow.com/kb?id=known_error_portal (4055 ms)
+2027-01-01T00:14:42Z WARNING verify: Attempt 1/3 failed for https://support.servicenow.com/kb?id=kb_article_view_popup&sysparm_article=KB0965240 (No article body, login wall, or not-found message within 45s); retrying in 6s
+2027-01-01T00:14:43Z WARNING verify: Attempt 1/3 failed for https://support.servicenow.com/kb?id=kb_home (No article body, login wall, or not-found message within 45s); retrying in 6s
+2027-01-01T00:15:35Z WARNING verify: Attempt 2/3 failed for https://support.servicenow.com/kb?id=kb_article_view_popup&sysparm_article=KB0965240 (No article body, login wall, or not-found message within 45s); retrying in 14s
+2027-01-01T00:15:35Z WARNING verify: Attempt 2/3 failed for https://support.servicenow.com/kb?id=kb_home (No article body, login wall, or not-found message within 45s); retrying in 14s
+2027-01-01T00:16:36Z INFO    verify: [715/716] Error        https://support.servicenow.com/kb?id=kb_article_view_popup&sysparm_article=KB0965240 (45002 ms) [No article body, login wall, or not-found message within 45s]
+2027-01-01T00:16:36Z INFO    verify: [716/716] Error        https://support.servicenow.com/kb?id=kb_home (45002 ms) [No article body, login wall, or not-found message within 45s]
+2027-01-01T00:16:36Z INFO    verify: Status counts so far: {'Accessible': 303, 'Inaccessible': 409, 'Not found': 0, 'Error': 3, 'Redirect': 1}
+2027-01-01T00:16:36Z INFO    verify: All 716 unique URLs have a recorded status.
